@@ -18,6 +18,52 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/themes/dark.css">
 </head>
 <body>
+<!-- LOGIN SCREEN -->
+<div id="loginOverlay" style="position:fixed;top:0;left:0;width:100%;height:100%;background:linear-gradient(135deg,#1a1a2e 0%,#16213e 50%,#0f3460 100%);z-index:99999;display:flex;align-items:center;justify-content:center;font-family:Cairo,Tajawal,sans-serif;">
+    <div style="background:rgba(255,255,255,0.07);backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,0.15);border-radius:24px;padding:50px 40px;width:380px;max-width:90%;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,0.4);">
+        <div style="margin-bottom:30px;">
+            <div style="width:80px;height:80px;margin:0 auto 15px;background:linear-gradient(135deg,#e94560,#0f3460);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:36px;">&#128274;</div>
+            <h2 style="color:#fff;margin:0 0 5px;font-size:24px;font-weight:700;">&#1578;&#1587;&#1580;&#1610;&#1604; &#1575;&#1604;&#1583;&#1582;&#1608;&#1604;</h2>
+            <p style="color:rgba(255,255,255,0.5);margin:0;font-size:14px;">Dashboard - &#1604;&#1608;&#1581;&#1577; &#1575;&#1604;&#1578;&#1581;&#1603;&#1605;</p>
+        </div>
+        <div style="margin-bottom:18px;text-align:right;">
+            <label style="color:rgba(255,255,255,0.7);font-size:13px;margin-bottom:6px;display:block;">&#1575;&#1587;&#1605; &#1575;&#1604;&#1605;&#1587;&#1578;&#1582;&#1583;&#1605;</label>
+            <input type="text" id="loginUser" placeholder="&#1571;&#1583;&#1582;&#1604; &#1575;&#1587;&#1605; &#1575;&#1604;&#1605;&#1587;&#1578;&#1582;&#1583;&#1605;" style="width:100%;padding:14px 16px;border:1px solid rgba(255,255,255,0.15);border-radius:12px;background:rgba(255,255,255,0.08);color:#fff;font-size:15px;font-family:inherit;outline:none;box-sizing:border-box;transition:border 0.3s;" onfocus="this.style.borderColor='#e94560'" onblur="this.style.borderColor='rgba(255,255,255,0.15)'">
+        </div>
+        <div style="margin-bottom:24px;text-align:right;">
+            <label style="color:rgba(255,255,255,0.7);font-size:13px;margin-bottom:6px;display:block;">&#1603;&#1604;&#1605;&#1577; &#1575;&#1604;&#1605;&#1585;&#1608;&#1585;</label>
+            <input type="password" id="loginPass" placeholder="&#1571;&#1583;&#1582;&#1604; &#1603;&#1604;&#1605;&#1577; &#1575;&#1604;&#1605;&#1585;&#1608;&#1585;" style="width:100%;padding:14px 16px;border:1px solid rgba(255,255,255,0.15);border-radius:12px;background:rgba(255,255,255,0.08);color:#fff;font-size:15px;font-family:inherit;outline:none;box-sizing:border-box;transition:border 0.3s;" onfocus="this.style.borderColor='#e94560'" onblur="this.style.borderColor='rgba(255,255,255,0.15)'" onkeydown="if(event.key==='Enter')doLogin()">
+        </div>
+        <div id="loginError" style="color:#ff6b6b;font-size:13px;margin-bottom:12px;display:none;">&#9888;&#65039; &#1575;&#1587;&#1605; &#1575;&#1604;&#1605;&#1587;&#1578;&#1582;&#1583;&#1605; &#1571;&#1608; &#1603;&#1604;&#1605;&#1577; &#1575;&#1604;&#1605;&#1585;&#1608;&#1585; &#1594;&#1610;&#1585; &#1589;&#1581;&#1610;&#1581;&#1577;</div>
+        <button onclick="doLogin()" style="width:100%;padding:14px;border:none;border-radius:12px;background:linear-gradient(135deg,#e94560,#c23152);color:#fff;font-size:16px;font-weight:700;font-family:inherit;cursor:pointer;transition:transform 0.2s,box-shadow 0.2s;box-shadow:0 4px 15px rgba(233,69,96,0.4);" onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 6px 20px rgba(233,69,96,0.5)'" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 4px 15px rgba(233,69,96,0.4)'">&#1583;&#1582;&#1608;&#1604; &#128640;</button>
+    </div>
+</div>
+<script>
+function doLogin(){
+    var u=document.getElementById('loginUser').value.trim();
+    var p=document.getElementById('loginPass').value;
+    if(u==='admin'&&p==='170995'){
+        sessionStorage.setItem('dashAuth','1');
+        document.getElementById('loginOverlay').style.display='none';
+    }else{
+        var err=document.getElementById('loginError');
+        err.style.display='block';
+        document.getElementById('loginPass').value='';
+        document.getElementById('loginPass').focus();
+    }
+}
+(function(){
+    if(sessionStorage.getItem('dashAuth')==='1'){
+        document.getElementById('loginOverlay').style.display='none';
+    }else{
+        document.getElementById('loginOverlay').style.display='flex';
+        setTimeout(function(){var u=document.getElementById('loginUser');if(u)u.focus();},300);
+    }
+})();
+</script>
+<!-- END LOGIN SCREEN -->
+
+
 
     <!-- Login Screen -->
     
