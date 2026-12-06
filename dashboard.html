@@ -2332,6 +2332,70 @@ function initModals(){
                 deleteTarget = null;
                 showToast(`🗑️ تم حذف بند "${name}"`, 'info');
             }
+            else if(deleteType === 'revenue') {
+                const t = String(deleteTarget);
+                const ri = revenue.findIndex(r => String(r.id) === t);
+                if(ri > -1) revenue.splice(ri, 1);
+                save();
+                try { renderRevenue(); } catch(e) {}
+                try { renderOverview(); } catch(e) {}
+                try { renderFinancialSummary(); } catch(e) {}
+                closeModal('deleteModal');
+                deleteTarget = null;
+                showToast('🗑️ تم حذف الإيراد بنجاح', 'info');
+            }
+            else if(deleteType === 'extract') {
+                const t = String(deleteTarget);
+                const ei = extracts.findIndex(x => String(x.id) === t);
+                if(ei > -1) extracts.splice(ei, 1);
+                currentExtractId = null;
+                save();
+                closeModal('deleteModal');
+                deleteTarget = null;
+                try { onExtractContractorChange(); } catch(e) {}
+                try { renderOverview(); } catch(e) {}
+                showToast('🗑️ تم حذف المستخلص بنجاح', 'info');
+            }
+            else if(deleteType === 'supExtract') {
+                const t = String(deleteTarget);
+                const si = supplierExtracts.findIndex(x => String(x.id) === t);
+                if(si > -1) supplierExtracts.splice(si, 1);
+                currentSupExtractId = null;
+                save();
+                closeModal('deleteModal');
+                deleteTarget = null;
+                try { onSupExtractSupplierChange(); } catch(e) {}
+                try { renderOverview(); } catch(e) {}
+                showToast('🗑️ تم حذف المستخلص بنجاح', 'info');
+            }
+            else if(deleteType === 'expense') {
+                const t = String(deleteTarget);
+                let xi = expenses.findIndex(x => x.id !== undefined && x.id !== null && String(x.id) === t);
+                if(xi < 0 && !isNaN(parseInt(t)) && expenses[parseInt(t)]) xi = parseInt(t);
+                if(xi > -1) expenses.splice(xi, 1);
+                save();
+                try { renderExpenses(); } catch(e) {}
+                try { renderOverview(); } catch(e) {}
+                try { renderFinancialSummary(); } catch(e) {}
+                closeModal('deleteModal');
+                deleteTarget = null;
+                showToast('🗑️ تم حذف المصروف بنجاح', 'info');
+            }
+            else if(deleteType === 'inventoryProduct') {
+                const t = String(deleteTarget);
+                const pi = inventory.findIndex(p => String(p.id) === t);
+                if(pi > -1) inventory.splice(pi, 1);
+                save();
+                try { hide('inventoryCardContent'); } catch(e) {}
+                try { onInventoryItemChange(); } catch(e) {}
+                closeModal('deleteModal');
+                deleteTarget = null;
+                showToast('🗑️ تم حذف كارت الصنف بنجاح', 'info');
+            }
+            else {
+                closeModal('deleteModal');
+                deleteTarget = null;
+            }
         };
     }
 
@@ -3925,6 +3989,7 @@ function submitEditExpense(e) {
 function openEditRevenueModal(id) {
     const rev = revenue.find(x => String(x.id) === String(id));
     if (!rev) return;
+    const setV = (elemId, val) => { const el = gi(elemId); if (el) el.value = (val !== undefined && val !== null) ? val : ''; };
     setV('editRevenueId', rev.id);
     setV('editRevenueDate', rev.date);
     setV('editRevenueFlowType', rev.flowType);
