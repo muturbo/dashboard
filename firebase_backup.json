@@ -407,14 +407,14 @@
         "type": "مصروفات بنكيه"
       },
       {
-        "amount": 14100000,
+        "amount": 35000000,
         "beneficiary": "بنك مصر",
         "createdAt": "2026-08-05T18:24:21.646Z",
         "date": "30/7/2026",
         "description": "قروض طويلة الاجل",
         "id": 1785954261646.8696,
         "type": "التزامات غير متداوله",
-        "updatedAt": "2026-08-19T14:08:25.607Z"
+        "updatedAt": "2026-11-11T15:44:56.417Z"
       },
       {
         "amount": 57000,
@@ -1034,6 +1034,285 @@
         "description": "سداد تامينات م 2 مناقصه 15",
         "id": 1792301448723.7556,
         "type": "رسوم و تراخيص حكوميه"
+      },
+      {
+        "amount": 2250,
+        "beneficiary": "م/محمد البحيرى",
+        "createdAt": "2026-10-28T18:08:48.746Z",
+        "date": "21/10/2026",
+        "description": "غداء+بوفيه",
+        "id": 1793210928746.4614,
+        "type": "بوفيه و ضيافه"
+      },
+      {
+        "amount": 300,
+        "beneficiary": "عربية الاسمنت",
+        "createdAt": "2026-10-28T18:09:18.637Z",
+        "date": "21/10/2026",
+        "description": "اكرامية عربية الاسمنت",
+        "id": 1793210958637.4282,
+        "type": "اكراميات تسيير اعمال"
+      },
+      {
+        "amount": 110,
+        "beneficiary": "م / احمد داوود",
+        "createdAt": "2026-10-28T18:09:56.370Z",
+        "date": "21/10/2026",
+        "description": "بنزين للمولد",
+        "id": 1793210996370.726,
+        "type": "وقود و محروقات "
+      },
+      {
+        "amount": 1000,
+        "beneficiary": "عم سيد",
+        "createdAt": "2026-10-28T18:10:24.142Z",
+        "date": "21/10/2026",
+        "description": "ايجار مولد",
+        "id": 1793211024142.2815,
+        "type": "ايجار معدات"
+      },
+      {
+        "amount": 800,
+        "beneficiary": "خالد",
+        "createdAt": "2026-10-28T18:10:50.815Z",
+        "date": "21/10/2026",
+        "description": "سلف للموظفين",
+        "id": 1793211050815.587,
+        "type": "سلف عاملين"
+      },
+      {
+        "amount": 2200,
+        "beneficiary": "م/محمد البحيرى",
+        "createdAt": "2026-10-28T18:11:16.873Z",
+        "date": "21/10/2026",
+        "description": "بدل ساعات اضافيه للاستشارى",
+        "id": 1793211076873.399,
+        "type": "اشراف هندسى"
+      },
+      {
+        "amount": 2475,
+        "beneficiary": "مركز البحوث",
+        "createdAt": "2026-10-28T18:11:54.922Z",
+        "date": "21/10/2026",
+        "description": "تكسير مكعبات",
+        "id": 1793211114922.177,
+        "type": "اختبارات و تجارب موقع"
+      },
+      {
+        "amount": 1500,
+        "beneficiary": "مصطفى",
+        "createdAt": "2026-10-28T18:12:22.705Z",
+        "date": "21/10/2026",
+        "description": "انتقال اداراى",
+        "id": 1793211142705.3867,
+        "type": "مصروفات اداريه "
+      },
+      {
+        "amount": 1000,
+        "beneficiary": "ا/علاء",
+        "createdAt": "2026-11-04T18:08:53.404Z",
+        "date": "28/10/2026",
+        "description": "اكرامية تسيير اعمال",
+        "id": 1793815733404.807,
+        "type": "اكراميات تسيير اعمال"
+      },
+      {
+        "amount": 800,
+        "beneficiary": "خالد",
+        "createdAt": "2026-11-04T18:09:24.002Z",
+        "date": "28/10/2026",
+        "description": "سلف للموظفين",
+        "id": 1793815764002.0115,
+        "type": "سلف عاملين"
+      },
+      {
+        "amount": 3300,
+        "beneficiary": "مركز البحوث",
+        "createdAt": "2026-11-04T18:10:17.776Z",
+        "date": "28/10/2026",
+        "description": "تكسير مكعبات",
+        "id": 1793815817776.2612,
+        "type": "اختبارات موقع "
+      },
+      {
+        "amount": 1200,
+        "beneficiary": "م/محمد البحيرى",
+        "createdAt": "2026-11-04T18:10:39.775Z",
+        "date": "28/10/2026",
+        "description": "بدل ساعات اضافيه للاستشارى",
+        "id": 1793815839775.004,
+        "type": "اشراف هندسى"
+      },
+      {
+        "amount": 10000,
+        "beneficiary": "محمد محمود عبدالله",
+        "createdAt": "2026-11-09T06:41:26.660Z",
+        "date": "5/11/2026",
+        "description": "راتب شهر 10",
+        "id": 1794206486660.468,
+        "type": "اجور و مرتبات"
+      },
+      {
+        "amount": 800,
+        "beneficiary": "خالد",
+        "createdAt": "2026-11-09T06:41:59.426Z",
+        "date": "2026/11/5",
+        "description": "صرف سلف للعاملين",
+        "id": 1794206519426.215,
+        "type": "سلف عاملين"
+      },
+      {
+        "amount": 1800,
+        "beneficiary": "م/محمد البحيرى",
+        "createdAt": "2026-11-09T06:42:18.031Z",
+        "date": "2026/11/5",
+        "description": "بدل ساعات اضافيه للاستشارى",
+        "id": 1794206538031.6318,
+        "type": "اشراف هندسى"
+      },
+      {
+        "amount": 500,
+        "beneficiary": "سواق البامب",
+        "createdAt": "2026-11-09T06:43:00.081Z",
+        "date": "2026/11/5",
+        "description": "اكرامية تسيير اعمال",
+        "id": 1794206580081.9229,
+        "type": "اكراميات تسيير اعمال"
+      },
+      {
+        "amount": 15000,
+        "beneficiary": "م/احمد داوود",
+        "createdAt": "2026-11-18T17:21:22.970Z",
+        "date": "2026/11/12",
+        "description": "راتب شهر 10",
+        "id": 1795022482970.1328,
+        "type": "اجور و مرتبات"
+      },
+      {
+        "amount": 1800,
+        "beneficiary": "خالد الغفير",
+        "createdAt": "2026-11-18T17:22:16.074Z",
+        "date": "2026/11/12",
+        "description": "راتب شهر 10",
+        "id": 1795022536074.1868,
+        "type": "اجور و مرتبات"
+      },
+      {
+        "amount": 1980,
+        "beneficiary": "مركز البحوث",
+        "createdAt": "2026-11-18T17:23:22.208Z",
+        "date": "12/11/2026",
+        "description": "تكسير مكعبات",
+        "id": 1795022602208.1853,
+        "type": "اختبارات و تجارب موقع"
+      },
+      {
+        "amount": 1500,
+        "beneficiary": "م/محمد البحيرى",
+        "createdAt": "2026-11-18T17:23:42.041Z",
+        "date": "2026/11/12",
+        "description": "بدل ساعات اضافيه للاستشارى",
+        "id": 1795022622041.3938,
+        "type": "اشراف هندسى"
+      },
+      {
+        "amount": 230,
+        "beneficiary": "م/محمد البحيرى",
+        "createdAt": "2026-11-18T17:24:09.630Z",
+        "date": "2026/11/12",
+        "description": "بوفيه للاستشارى",
+        "id": 1795022649630.341,
+        "type": "بوفيه و ضيافه"
+      },
+      {
+        "amount": 200,
+        "beneficiary": "عربية الحديد",
+        "createdAt": "2026-11-18T17:24:38.645Z",
+        "date": "2026/11/12",
+        "description": "اكرامية تسيير اعمال",
+        "id": 1795022678645.1123,
+        "type": "اكراميات تسيير اعمال"
+      },
+      {
+        "amount": 50,
+        "beneficiary": "م/احمد داوود",
+        "createdAt": "2026-11-18T17:25:14.441Z",
+        "date": "2026/11/12",
+        "description": "طباعة ريكوستات",
+        "id": 1795022714441.4773,
+        "type": "ادوات مكتبيه و مطبوعات"
+      },
+      {
+        "amount": 500,
+        "beneficiary": "م/احمد داوود",
+        "createdAt": "2026-11-25T18:11:47.424Z",
+        "date": "19/11/2026",
+        "description": "مصروفات اداريه",
+        "id": 1795630307424.271,
+        "type": "مصروفات اداريه "
+      },
+      {
+        "amount": 1000,
+        "beneficiary": "م/محمد البحيرى",
+        "createdAt": "2026-11-25T18:12:14.145Z",
+        "date": "19/11/2026",
+        "description": "بدل ساعات اضافيه للاستشارى",
+        "id": 1795630334145.8381,
+        "type": "اشراف هندسى"
+      },
+      {
+        "amount": 800,
+        "beneficiary": "حسن اسماعيل",
+        "createdAt": "2026-11-28T12:47:04.560Z",
+        "date": "26/11/2026",
+        "description": "سلف للموظفين",
+        "id": 1795870024560.9128,
+        "type": "سلف عاملين"
+      },
+      {
+        "amount": 2000,
+        "beneficiary": "م/محمد البحيرى",
+        "createdAt": "2026-11-28T12:47:34.940Z",
+        "date": "26/11/2026",
+        "description": "بدل ساعات اضافيه للاستشارى",
+        "id": 1795870054940.6084,
+        "type": "اشراف هندسى"
+      },
+      {
+        "amount": 500,
+        "beneficiary": "م/احمد داوود",
+        "createdAt": "2026-11-28T12:48:08.740Z",
+        "date": "26/11/2026",
+        "description": "بدل غفره",
+        "id": 1795870088740.543,
+        "type": "مصروفات تشغيل"
+      },
+      {
+        "amount": 600,
+        "beneficiary": "بناء",
+        "createdAt": "2026-11-28T12:48:34.163Z",
+        "date": "26/11/2026",
+        "description": "دكة بناء",
+        "id": 1795870114163.3442,
+        "type": "مصروفات تشغيل"
+      },
+      {
+        "amount": 4950,
+        "beneficiary": "مركز البحوث",
+        "createdAt": "2026-11-28T12:49:09.194Z",
+        "date": "26/11/2026",
+        "description": "تكسير مكعبات",
+        "id": 1795870149194.3394,
+        "type": "اختبارات ة اجلرب موقع"
+      },
+      {
+        "amount": 3200,
+        "beneficiary": "م/احمد داوود",
+        "createdAt": "2026-11-28T12:49:33.931Z",
+        "date": "26/11/2026",
+        "description": "بدل فرمجه",
+        "id": 1795870173931.5234,
+        "type": "مصروفات تشغيل "
       }
     ],
     "extracts": [
@@ -1224,7 +1503,7 @@
             "prevQty": 0,
             "price": 175,
             "rowDate": "7/10/2026",
-            "type": "تنفيذ",
+            "type": "توريد",
             "unit": "م³"
           },
           {
@@ -1237,7 +1516,85 @@
             "prevQty": 0,
             "price": 175,
             "rowDate": "14/10/2026",
-            "type": "تنفيذ",
+            "type": "توريد",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "",
+            "currentQty": 960,
+            "deductions": 0,
+            "description": "توريد احلال",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 175,
+            "rowDate": "28/10/2026",
+            "type": "توريد",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "",
+            "currentQty": 800,
+            "deductions": 0,
+            "description": "توريد احلال",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 175,
+            "rowDate": "4/11/2026",
+            "type": "توريد",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "",
+            "currentQty": 120,
+            "deductions": 0,
+            "description": "توريد حرش",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 175,
+            "rowDate": "11/11/2026",
+            "type": "توريد",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "",
+            "currentQty": 400,
+            "deductions": 0,
+            "description": "توريد احلال",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 175,
+            "rowDate": "11/11/2026",
+            "type": "توريد",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "",
+            "currentQty": 800,
+            "deductions": 0,
+            "description": "توريد احلال",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 175,
+            "rowDate": "18/11/2026",
+            "type": "توريد",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "",
+            "currentQty": 60,
+            "deductions": 0,
+            "description": "توريد احلال",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 175,
+            "rowDate": "25/11/2026",
+            "type": "توريد",
             "unit": "م³"
           }
         ]
@@ -1268,7 +1625,7 @@
             "currentQty": 160,
             "deductions": 0,
             "description": "صب قاعده مسلحه",
-            "disbursementPct": 80,
+            "disbursementPct": 90,
             "itemPct": 100,
             "prevQty": 0,
             "price": 1000,
@@ -1379,6 +1736,71 @@
             "rowDate": "14/10/2026",
             "type": "تنفيذ",
             "unit": "م³"
+          },
+          {
+            "buildingNo": "175",
+            "currentQty": 60,
+            "deductions": 0,
+            "description": "سقف التالت",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1000,
+            "rowDate": "21/10/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "175",
+            "currentQty": 15,
+            "deductions": 0,
+            "description": "اعمدة رابع",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1000,
+            "rowDate": "28/10/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "175",
+            "currentQty": 60,
+            "deductions": 0,
+            "description": "سقف الرابع",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1000,
+            "rowDate": "11/11/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "175",
+            "currentQty": 13,
+            "deductions": 0,
+            "description": "اعمدة الخامس",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1000,
+            "rowDate": "2026/11/25",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "175",
+            "currentQty": 1,
+            "deductions": 0,
+            "description": "دكه",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 2000,
+            "rowDate": "2026/11/25",
+            "type": "تنفيذ",
+            "unit": "مقطوعية"
           }
         ]
       },
@@ -1431,7 +1853,7 @@
             "currentQty": 160,
             "deductions": 0,
             "description": "قاعده مسلحه",
-            "disbursementPct": 75,
+            "disbursementPct": 85,
             "itemPct": 100,
             "prevQty": 0,
             "price": 1000,
@@ -1516,6 +1938,58 @@
             "rowDate": "14/10/2026",
             "type": "تنفيذ",
             "unit": "م³"
+          },
+          {
+            "buildingNo": "174",
+            "currentQty": 60,
+            "deductions": 0,
+            "description": "سقف التانى",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1000,
+            "rowDate": "21/10/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "174",
+            "currentQty": 15,
+            "deductions": 0,
+            "description": "اعمدة تالت",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1000,
+            "rowDate": "28/10/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "174",
+            "currentQty": 60,
+            "deductions": 0,
+            "description": "سقف تالت",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1000,
+            "rowDate": "4/11/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "174",
+            "currentQty": 14,
+            "deductions": 0,
+            "description": "اعمدة الرابع",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1000,
+            "rowDate": "11/11/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
           }
         ]
       },
@@ -1568,7 +2042,7 @@
             "currentQty": 160,
             "deductions": 0,
             "description": "قاعده مسلحه",
-            "disbursementPct": 90,
+            "disbursementPct": 95,
             "itemPct": 100,
             "prevQty": 0,
             "price": 1000,
@@ -1710,14 +2184,66 @@
             "buildingNo": "155",
             "currentQty": 60,
             "deductions": 0,
-            "description": "سقف الرباع",
+            "description": "سقف الرابع",
             "disbursementPct": 95,
             "itemPct": 100,
             "prevQty": 0,
             "price": 1000,
             "rowDate": "14/10/2026",
             "type": "تنفيذ",
-            "unit": "م²"
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "155",
+            "currentQty": 13,
+            "deductions": 0,
+            "description": "اعمدة الخامس",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1000,
+            "rowDate": "2026/10/21",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "155",
+            "currentQty": 62,
+            "deductions": 0,
+            "description": "سقف الخامس",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1000,
+            "rowDate": "28/10/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "155",
+            "currentQty": 10,
+            "deductions": 0,
+            "description": "دروه",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1000,
+            "rowDate": "4/11/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "155",
+            "currentQty": 1,
+            "deductions": 0,
+            "description": "دكه",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 2000,
+            "rowDate": "4/11/2026",
+            "type": "تنفيذ",
+            "unit": "مقطوعية"
           }
         ]
       },
@@ -1747,7 +2273,7 @@
             "currentQty": 160,
             "deductions": 0,
             "description": "قاعده مسلجه",
-            "disbursementPct": 75,
+            "disbursementPct": 85,
             "itemPct": 100,
             "prevQty": 0,
             "price": 1000,
@@ -1832,6 +2358,58 @@
             "rowDate": "14/10/2026",
             "type": "تنفيذ",
             "unit": "م³"
+          },
+          {
+            "buildingNo": "154",
+            "currentQty": 60,
+            "deductions": 0,
+            "description": "سقف التانى",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1000,
+            "rowDate": "28/10/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "154",
+            "currentQty": 15,
+            "deductions": 0,
+            "description": "اعمدة تالت",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1000,
+            "rowDate": "4/11/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "154",
+            "currentQty": 60,
+            "deductions": 0,
+            "description": "سقف تالت",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1000,
+            "rowDate": "18/11/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "154",
+            "currentQty": 14,
+            "deductions": 0,
+            "description": "اعمدة الرابع",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1000,
+            "rowDate": "25/11/2026",
+            "type": "تنفيذ",
+            "unit": "م²"
           }
         ]
       },
@@ -1861,7 +2439,7 @@
             "currentQty": 160,
             "deductions": 0,
             "description": "قاعده مسلحه",
-            "disbursementPct": 75,
+            "disbursementPct": 80,
             "itemPct": 100,
             "prevQty": 0,
             "price": 1000,
@@ -1933,6 +2511,58 @@
             "rowDate": "7/10/2026",
             "type": "تنفيذ",
             "unit": "م³"
+          },
+          {
+            "buildingNo": "151",
+            "currentQty": 15,
+            "deductions": 0,
+            "description": "اعمدة التانى",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1000,
+            "rowDate": "21/10/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "151",
+            "currentQty": 60,
+            "deductions": 0,
+            "description": "سقف تانى",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1000,
+            "rowDate": "4/11/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "151",
+            "currentQty": 15,
+            "deductions": 0,
+            "description": "اعمدة تالت",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1000,
+            "rowDate": "11/11/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "151",
+            "currentQty": 60,
+            "deductions": 0,
+            "description": "سقف التالت",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1000,
+            "rowDate": "25/11/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
           }
         ]
       },
@@ -1962,7 +2592,7 @@
             "currentQty": 160,
             "deductions": 0,
             "description": "قاعده مسلحه",
-            "disbursementPct": 75,
+            "disbursementPct": 85,
             "itemPct": 100,
             "prevQty": 0,
             "price": 1000,
@@ -2047,6 +2677,45 @@
             "rowDate": "7/10/2026",
             "type": "تنفيذ",
             "unit": "م³"
+          },
+          {
+            "buildingNo": "153",
+            "currentQty": 60,
+            "deductions": 0,
+            "description": "سقف التانى",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1000,
+            "rowDate": "21/10/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "153",
+            "currentQty": 15,
+            "deductions": 0,
+            "description": "اعمدة تالت",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1000,
+            "rowDate": "4/11/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "153",
+            "currentQty": 60,
+            "deductions": 0,
+            "description": "سقف تالت",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1000,
+            "rowDate": "18/11/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
           }
         ]
       },
@@ -2063,7 +2732,7 @@
             "currentQty": 160,
             "deductions": 0,
             "description": "قاعده مسلحه",
-            "disbursementPct": 65,
+            "disbursementPct": 70,
             "itemPct": 100,
             "prevQty": 0,
             "price": 300,
@@ -2081,6 +2750,32 @@
             "prevQty": 0,
             "price": 300,
             "rowDate": "1/10/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "178",
+            "currentQty": 62,
+            "deductions": 0,
+            "description": "سقف الارضى",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 300,
+            "rowDate": "4/11/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "178",
+            "currentQty": 17,
+            "deductions": 0,
+            "description": "اعمدة الاول",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 300,
+            "rowDate": "11/11/2026",
             "type": "تنفيذ",
             "unit": "م³"
           }
@@ -2135,7 +2830,7 @@
             "currentQty": 160,
             "deductions": 0,
             "description": "قاعده مسلحه",
-            "disbursementPct": 65,
+            "disbursementPct": 70,
             "itemPct": 100,
             "prevQty": 0,
             "price": 1000,
@@ -2165,9 +2860,48 @@
             "itemPct": 100,
             "prevQty": 0,
             "price": 1000,
-            "rowDate": "2026/10/03",
+            "rowDate": "3/10/2026",
             "type": "تنفيذ",
             "unit": "م³"
+          },
+          {
+            "buildingNo": "178",
+            "currentQty": 62,
+            "deductions": 0,
+            "description": "سقف الارضى",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1000,
+            "rowDate": "28/10/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "178",
+            "currentQty": 1,
+            "deductions": 0,
+            "description": "فرق تخشيب",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 15000,
+            "rowDate": "28/10/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "178",
+            "currentQty": 17,
+            "deductions": 0,
+            "description": "اعمدة اول ",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1000,
+            "rowDate": "11/11/2026",
+            "type": "تنفيذ",
+            "unit": "م²"
           }
         ]
       },
@@ -2563,6 +3297,84 @@
             "prevQty": 0,
             "price": 130,
             "rowDate": "14/10/2026",
+            "type": "توريد",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "",
+            "currentQty": 20,
+            "deductions": 0,
+            "description": "توريد مياه",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 130,
+            "rowDate": "21/10/2026",
+            "type": "توريد",
+            "unit": "م²"
+          },
+          {
+            "buildingNo": "",
+            "currentQty": 20,
+            "deductions": 0,
+            "description": "توريد مياه",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 130,
+            "rowDate": "2026/10/28",
+            "type": "توريد",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "",
+            "currentQty": 40,
+            "deductions": 0,
+            "description": "توريد مياه",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 130,
+            "rowDate": "4/11/2026",
+            "type": "توريد",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "",
+            "currentQty": 20,
+            "deductions": 0,
+            "description": "توريد مياه",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 130,
+            "rowDate": "11/11/2026",
+            "type": "توريد",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "",
+            "currentQty": 20,
+            "deductions": 0,
+            "description": "توريد مياه",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 130,
+            "rowDate": "18/11/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "",
+            "currentQty": 40,
+            "deductions": 0,
+            "description": "توريد مياه",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 130,
+            "rowDate": "25/11/2026",
             "type": "تنفيذ",
             "unit": "م³"
           }
@@ -3271,6 +4083,409 @@
             "rowDate": "14/10/2026",
             "type": "تنفيذ",
             "unit": "مقطوعية"
+          },
+          {
+            "buildingNo": "151",
+            "currentQty": 1,
+            "deductions": 0,
+            "description": "اعمدة تانى",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1100,
+            "rowDate": "21/10/2026",
+            "type": "تنفيذ",
+            "unit": "مقطوعية"
+          },
+          {
+            "buildingNo": "155",
+            "currentQty": 1,
+            "deductions": 0,
+            "description": "اعمدة خامس",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1100,
+            "rowDate": "21/10/2026",
+            "type": "تنفيذ",
+            "unit": "مقطوعية"
+          },
+          {
+            "buildingNo": "174",
+            "currentQty": 1,
+            "deductions": 0,
+            "description": "سقف التانى",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1100,
+            "rowDate": "21/10/2026",
+            "type": "تنفيذ",
+            "unit": "مقطوعية"
+          },
+          {
+            "buildingNo": "177",
+            "currentQty": 1,
+            "deductions": 0,
+            "description": "سقف الارضى",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1100,
+            "rowDate": "21/10/2026",
+            "type": "تنفيذ",
+            "unit": "مقطوعية"
+          },
+          {
+            "buildingNo": "176",
+            "currentQty": 1,
+            "deductions": 0,
+            "description": "سقف التانى",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1100,
+            "rowDate": "21/10/2026",
+            "type": "تنفيذ",
+            "unit": "مقطوعية"
+          },
+          {
+            "buildingNo": "153",
+            "currentQty": 1,
+            "deductions": 0,
+            "description": "سقف التانى",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1100,
+            "rowDate": "21/10/2026",
+            "type": "تنفيذ",
+            "unit": "مقطوعية"
+          },
+          {
+            "buildingNo": "175",
+            "currentQty": 1,
+            "deductions": 0,
+            "description": "سقف تالت",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1100,
+            "rowDate": "21/10/2026",
+            "type": "تنفيذ",
+            "unit": "مقطوعية"
+          },
+          {
+            "buildingNo": "154",
+            "currentQty": 1,
+            "deductions": 0,
+            "description": "سقف تانى",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1100,
+            "rowDate": "2026/10/28",
+            "type": "تنفيذ",
+            "unit": "مقطوعية"
+          },
+          {
+            "buildingNo": "174",
+            "currentQty": 1,
+            "deductions": 0,
+            "description": "اعمدة تالت",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1100,
+            "rowDate": "28/10/2026",
+            "type": "تنفيذ",
+            "unit": "مقطوعية"
+          },
+          {
+            "buildingNo": "175",
+            "currentQty": 1,
+            "deductions": 0,
+            "description": "اعمدة رابع",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1100,
+            "rowDate": "28/10/2026",
+            "type": "تنفيذ",
+            "unit": "مقطوعية"
+          },
+          {
+            "buildingNo": "176",
+            "currentQty": 1,
+            "deductions": 0,
+            "description": "اعمدة تالت",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1100,
+            "rowDate": "28/10/2026",
+            "type": "تنفيذ",
+            "unit": "مقطوعية"
+          },
+          {
+            "buildingNo": "155",
+            "currentQty": 1,
+            "deductions": 0,
+            "description": "سقف خامس",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1100,
+            "rowDate": "28/10/2026",
+            "type": "تنفيذ",
+            "unit": "مقطوعية"
+          },
+          {
+            "buildingNo": "178",
+            "currentQty": 1,
+            "deductions": 0,
+            "description": "سقف الارضى",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1100,
+            "rowDate": "4/11/2026",
+            "type": "تنفيذ",
+            "unit": "مقطوعية"
+          },
+          {
+            "buildingNo": "177",
+            "currentQty": 1,
+            "deductions": 0,
+            "description": "اعمدة اول",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1100,
+            "rowDate": "4/11/2026",
+            "type": "تنفيذ",
+            "unit": "مقطوعية"
+          },
+          {
+            "buildingNo": "151",
+            "currentQty": 1,
+            "deductions": 0,
+            "description": "سقف تانى",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1100,
+            "rowDate": "4/11/2026",
+            "type": "تنفيذ",
+            "unit": "مقطوعية"
+          },
+          {
+            "buildingNo": "153",
+            "currentQty": 1,
+            "deductions": 0,
+            "description": "اعمدة تالت",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1100,
+            "rowDate": "4/11/2026",
+            "type": "تنفيذ",
+            "unit": "مقطوعية"
+          },
+          {
+            "buildingNo": "154",
+            "currentQty": 1,
+            "deductions": 0,
+            "description": "اعمدة تالت",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1100,
+            "rowDate": "4/11/2026",
+            "type": "تنفيذ",
+            "unit": "مقطوعية"
+          },
+          {
+            "buildingNo": "174",
+            "currentQty": 1,
+            "deductions": 0,
+            "description": "سقف تالت",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1100,
+            "rowDate": "4/11/2026",
+            "type": "تنفيذ",
+            "unit": "مقطوعية"
+          },
+          {
+            "buildingNo": "155",
+            "currentQty": 1,
+            "deductions": 0,
+            "description": "دروه",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1100,
+            "rowDate": "4/11/2026",
+            "type": "تنفيذ",
+            "unit": "مقطوعية"
+          },
+          {
+            "buildingNo": "155",
+            "currentQty": 1,
+            "deductions": 0,
+            "description": "دكه",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1100,
+            "rowDate": "4/11/2026",
+            "type": "تنفيذ",
+            "unit": "مقطوعية"
+          },
+          {
+            "buildingNo": "174",
+            "currentQty": 1,
+            "deductions": 0,
+            "description": "اعمدة رابع",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1100,
+            "rowDate": "11/11/2026",
+            "type": "تنفيذ",
+            "unit": "مقطوعية"
+          },
+          {
+            "buildingNo": "151",
+            "currentQty": 1,
+            "deductions": 0,
+            "description": "اعمدة تالت",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1100,
+            "rowDate": "11/11/2026",
+            "type": "تنفيذ",
+            "unit": "مقطوعية"
+          },
+          {
+            "buildingNo": "176",
+            "currentQty": 1,
+            "deductions": 0,
+            "description": "سقف تالت",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1100,
+            "rowDate": "11/11/2026",
+            "type": "تنفيذ",
+            "unit": "مقطوعية"
+          },
+          {
+            "buildingNo": "175",
+            "currentQty": 1,
+            "deductions": 0,
+            "description": "سقف رابع",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1100,
+            "rowDate": "11/11/2026",
+            "type": "تنفيذ",
+            "unit": "مقطوعية"
+          },
+          {
+            "buildingNo": "178",
+            "currentQty": 1,
+            "deductions": 0,
+            "description": "اعمدة اول",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1100,
+            "rowDate": "11/11/2026",
+            "type": "تنفيذ",
+            "unit": "مقطوعية"
+          },
+          {
+            "buildingNo": "154",
+            "currentQty": 1,
+            "deductions": 0,
+            "description": "سقف تالت",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1100,
+            "rowDate": "18/11/2026",
+            "type": "تنفيذ",
+            "unit": "مقطوعية"
+          },
+          {
+            "buildingNo": "153",
+            "currentQty": 1,
+            "deductions": 0,
+            "description": "سقف تالت",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1100,
+            "rowDate": "18/11/2026",
+            "type": "تنفيذ",
+            "unit": "مقطوعية"
+          },
+          {
+            "buildingNo": "177",
+            "currentQty": 1,
+            "deductions": 0,
+            "description": "سقف اول",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1100,
+            "rowDate": "25/11/2026",
+            "type": "تنفيذ",
+            "unit": "مقطوعية"
+          },
+          {
+            "buildingNo": "175",
+            "currentQty": 1,
+            "deductions": 0,
+            "description": "دكه",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1100,
+            "rowDate": "25/11/2026",
+            "type": "تنفيذ",
+            "unit": "مقطوعية"
+          },
+          {
+            "buildingNo": "154",
+            "currentQty": 1,
+            "deductions": 0,
+            "description": "اعمدة رابع",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1100,
+            "rowDate": "25/11/2026",
+            "type": "تنفيذ",
+            "unit": "مقطوعية"
+          },
+          {
+            "buildingNo": "151",
+            "currentQty": 1,
+            "deductions": 0,
+            "description": "سقف تالت",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1100,
+            "rowDate": "25/11/2026",
+            "type": "تنفيذ",
+            "unit": "مقطوعية"
           }
         ]
       },
@@ -3300,7 +4515,7 @@
             "currentQty": 160,
             "deductions": 0,
             "description": "قاعده مسلحه",
-            "disbursementPct": 65,
+            "disbursementPct": 75,
             "itemPct": 100,
             "prevQty": 0,
             "price": 1000,
@@ -3318,6 +4533,58 @@
             "prevQty": 0,
             "price": 1000,
             "rowDate": "1/10/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "177",
+            "currentQty": 62,
+            "deductions": 0,
+            "description": "سقف الارضى",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1000,
+            "rowDate": "21/10/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "177",
+            "currentQty": 1,
+            "deductions": 0,
+            "description": "فرق تخشيب",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 15000,
+            "rowDate": "21/10/2026",
+            "type": "تنفيذ",
+            "unit": "مقطوعية"
+          },
+          {
+            "buildingNo": "177",
+            "currentQty": 17,
+            "deductions": 0,
+            "description": "اعمدة اول",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1000,
+            "rowDate": "4/11/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "177",
+            "currentQty": 60,
+            "deductions": 0,
+            "description": "سقف الاول",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1000,
+            "rowDate": "25/11/2026",
             "type": "تنفيذ",
             "unit": "م³"
           }
@@ -3431,6 +4698,84 @@
             "rowDate": "14/10/2026",
             "type": "تنفيذ",
             "unit": "عدد"
+          },
+          {
+            "buildingNo": "",
+            "currentQty": 12.5,
+            "deductions": 0,
+            "description": "لودر 50",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 800,
+            "rowDate": "21/10/2026",
+            "type": "تنفيذ",
+            "unit": "عدد"
+          },
+          {
+            "buildingNo": "",
+            "currentQty": 36.5,
+            "deductions": 0,
+            "description": "لودر 50",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 800,
+            "rowDate": "28/10/2026",
+            "type": "تنفيذ",
+            "unit": "عدد"
+          },
+          {
+            "buildingNo": "",
+            "currentQty": 19,
+            "deductions": 0,
+            "description": "لودر 50",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 800,
+            "rowDate": "4/11/2026",
+            "type": "تنفيذ",
+            "unit": "عدد"
+          },
+          {
+            "buildingNo": "",
+            "currentQty": 26,
+            "deductions": 0,
+            "description": "لودر 50",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 800,
+            "rowDate": "11/11/2026",
+            "type": "تنفيذ",
+            "unit": "عدد"
+          },
+          {
+            "buildingNo": "",
+            "currentQty": 36,
+            "deductions": 0,
+            "description": "لودر 50",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 800,
+            "rowDate": "18/11/2026",
+            "type": "تنفيذ",
+            "unit": "عدد"
+          },
+          {
+            "buildingNo": "",
+            "currentQty": 22,
+            "deductions": 0,
+            "description": "لودر 50",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 800,
+            "rowDate": "25/11/2026",
+            "type": "تنفيذ",
+            "unit": "عدد"
           }
         ]
       },
@@ -3491,6 +4836,84 @@
             "prevQty": 0,
             "price": 600,
             "rowDate": "14/10/2026",
+            "type": "تنفيذ",
+            "unit": "عدد"
+          },
+          {
+            "buildingNo": "",
+            "currentQty": 15,
+            "deductions": 0,
+            "description": "لودر صغير",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 600,
+            "rowDate": "21/10/2026",
+            "type": "تنفيذ",
+            "unit": "عدد"
+          },
+          {
+            "buildingNo": "",
+            "currentQty": 39,
+            "deductions": 0,
+            "description": "لودر صغير ",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 600,
+            "rowDate": "28/10/2026",
+            "type": "تنفيذ",
+            "unit": "عدد"
+          },
+          {
+            "buildingNo": "",
+            "currentQty": 32,
+            "deductions": 0,
+            "description": "لودرر صغير",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 600,
+            "rowDate": "4/11/2026",
+            "type": "تنفيذ",
+            "unit": "عدد"
+          },
+          {
+            "buildingNo": "",
+            "currentQty": 28,
+            "deductions": 0,
+            "description": "لودرر صغير",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 600,
+            "rowDate": "11/11/2026",
+            "type": "تنفيذ",
+            "unit": "عدد"
+          },
+          {
+            "buildingNo": "",
+            "currentQty": 39,
+            "deductions": 0,
+            "description": "لودر صغير",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 600,
+            "rowDate": "18/11/2026",
+            "type": "تنفيذ",
+            "unit": "عدد"
+          },
+          {
+            "buildingNo": "",
+            "currentQty": 48,
+            "deductions": 0,
+            "description": "لودر صغير",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 600,
+            "rowDate": "25/11/2026",
             "type": "تنفيذ",
             "unit": "عدد"
           }
@@ -3568,6 +4991,32 @@
             "rowDate": "14/10/2026",
             "type": "تنفيذ",
             "unit": "عدد"
+          },
+          {
+            "buildingNo": "",
+            "currentQty": 3.5,
+            "deductions": 0,
+            "description": "لودر 66",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1200,
+            "rowDate": "21/10/2026",
+            "type": "تنفيذ",
+            "unit": "عدد"
+          },
+          {
+            "buildingNo": "",
+            "currentQty": 1,
+            "deductions": 0,
+            "description": "لودر 66",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1200,
+            "rowDate": "28/10/2026",
+            "type": "تنفيذ",
+            "unit": "عدد"
           }
         ]
       },
@@ -3597,7 +5046,7 @@
             "currentQty": 160,
             "deductions": 0,
             "description": "قاعده مسلحه",
-            "disbursementPct": 75,
+            "disbursementPct": 85,
             "itemPct": 100,
             "prevQty": 0,
             "price": 1000,
@@ -3681,7 +5130,59 @@
             "price": 1000,
             "rowDate": "14/10/2026",
             "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "176",
+            "currentQty": 60,
+            "deductions": 0,
+            "description": "سقف التانى",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1000,
+            "rowDate": "21/10/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "176",
+            "currentQty": 15,
+            "deductions": 0,
+            "description": "اعمدة تالت",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1000,
+            "rowDate": "28/10/2026",
+            "type": "تنفيذ",
             "unit": "م²"
+          },
+          {
+            "buildingNo": "176",
+            "currentQty": 60,
+            "deductions": 0,
+            "description": "سقف التالت",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1000,
+            "rowDate": "11/11/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "176",
+            "currentQty": 0,
+            "deductions": 0,
+            "description": "اعمدة الرابع",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 14,
+            "price": 1000,
+            "rowDate": "25/11/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
           }
         ]
       },
@@ -3698,7 +5199,7 @@
             "currentQty": 160,
             "deductions": 0,
             "description": "قاعده مسلحه",
-            "disbursementPct": 65,
+            "disbursementPct": 75,
             "itemPct": 100,
             "prevQty": 0,
             "price": 300,
@@ -3718,6 +5219,45 @@
             "rowDate": "1/10/2026",
             "type": "تنفيذ",
             "unit": "م³"
+          },
+          {
+            "buildingNo": "177",
+            "currentQty": 62,
+            "deductions": 0,
+            "description": "سقف الارضى",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 300,
+            "rowDate": "21/10/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "177",
+            "currentQty": 17,
+            "deductions": 0,
+            "description": "اعمدة اول",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 300,
+            "rowDate": "4/11/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "177",
+            "currentQty": 60,
+            "deductions": 0,
+            "description": "سقف الاول",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 300,
+            "rowDate": "25/11/2026",
+            "type": "تنفيذ",
+            "unit": "م²"
           }
         ]
       },
@@ -3734,7 +5274,7 @@
             "currentQty": 160,
             "deductions": 0,
             "description": "قاعده مسلحه",
-            "disbursementPct": 75,
+            "disbursementPct": 85,
             "itemPct": 100,
             "prevQty": 0,
             "price": 300,
@@ -3806,6 +5346,58 @@
             "rowDate": "14/10/2026",
             "type": "تنفيذ",
             "unit": "م³"
+          },
+          {
+            "buildingNo": "176",
+            "currentQty": 60,
+            "deductions": 0,
+            "description": "سقف التانى",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 300,
+            "rowDate": "21/10/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "176",
+            "currentQty": 15,
+            "deductions": 0,
+            "description": "اعمدة تالت",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 300,
+            "rowDate": "28/10/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "176",
+            "currentQty": 60,
+            "deductions": 0,
+            "description": "سقف التالت",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 300,
+            "rowDate": "11/11/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "176",
+            "currentQty": 14,
+            "deductions": 0,
+            "description": "اعمدة رابع",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 300,
+            "rowDate": "25/11/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
           }
         ]
       },
@@ -3822,7 +5414,7 @@
             "currentQty": 160,
             "deductions": 0,
             "description": "قاعده مسلحه",
-            "disbursementPct": 80,
+            "disbursementPct": 90,
             "itemPct": 100,
             "prevQty": 0,
             "price": 300,
@@ -3920,6 +5512,71 @@
             "rowDate": "14/10/2026",
             "type": "تنفيذ",
             "unit": "م³"
+          },
+          {
+            "buildingNo": "175",
+            "currentQty": 60,
+            "deductions": 0,
+            "description": "سقف التالت",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 300,
+            "rowDate": "21/10/2026",
+            "type": "تنفيذ",
+            "unit": "م²"
+          },
+          {
+            "buildingNo": "175",
+            "currentQty": 14,
+            "deductions": 0,
+            "description": "اعمدة رابع",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 300,
+            "rowDate": "28/10/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "175",
+            "currentQty": 60,
+            "deductions": 0,
+            "description": "سقف الرابع",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 300,
+            "rowDate": "2026/11/11",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "175",
+            "currentQty": 13,
+            "deductions": 0,
+            "description": "اعمدة خامس",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 300,
+            "rowDate": "25/11/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "175",
+            "currentQty": 0,
+            "deductions": 0,
+            "description": "دكه",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 300,
+            "rowDate": "25/11/2026",
+            "type": "تنفيذ",
+            "unit": "م²"
           }
         ]
       },
@@ -3936,7 +5593,7 @@
             "currentQty": 160,
             "deductions": 0,
             "description": "قاعده مسلحه",
-            "disbursementPct": 75,
+            "disbursementPct": 85,
             "itemPct": 100,
             "prevQty": 0,
             "price": 300,
@@ -4008,6 +5665,58 @@
             "rowDate": "14/10/2026",
             "type": "تنفيذ",
             "unit": "م³"
+          },
+          {
+            "buildingNo": "174",
+            "currentQty": 60,
+            "deductions": 0,
+            "description": "سقف تانى",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 300,
+            "rowDate": "21/10/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "174",
+            "currentQty": 15,
+            "deductions": 0,
+            "description": "اعمدة تالت",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 300,
+            "rowDate": "28/10/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "174",
+            "currentQty": 60,
+            "deductions": 0,
+            "description": "سقف تالت",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 300,
+            "rowDate": "4/11/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "174",
+            "currentQty": 14,
+            "deductions": 0,
+            "description": "اعمدة الرابع",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 300,
+            "rowDate": "11/11/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
           }
         ]
       },
@@ -4024,7 +5733,7 @@
             "currentQty": 160,
             "deductions": 0,
             "description": "قاعده مسلحه",
-            "disbursementPct": 90,
+            "disbursementPct": 95,
             "itemPct": 100,
             "prevQty": 0,
             "price": 300,
@@ -4161,6 +5870,58 @@
             "rowDate": "14/10/2026",
             "type": "تنفيذ",
             "unit": "م³"
+          },
+          {
+            "buildingNo": "155",
+            "currentQty": 13,
+            "deductions": 0,
+            "description": "اعمدة الخامس",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 300,
+            "rowDate": "21/10/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "155",
+            "currentQty": 62,
+            "deductions": 0,
+            "description": "سقف الخامس",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 300,
+            "rowDate": "28/10/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "155",
+            "currentQty": 10,
+            "deductions": 0,
+            "description": "دروه",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 300,
+            "rowDate": "4/11/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "",
+            "currentQty": 0,
+            "deductions": 0,
+            "description": "دكه",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 0,
+            "rowDate": "4/11/2026",
+            "type": "تنفيذ",
+            "unit": "مقطوعية"
           }
         ]
       },
@@ -4177,7 +5938,7 @@
             "currentQty": 160,
             "deductions": 0,
             "description": "قاعدة مسلحه",
-            "disbursementPct": 75,
+            "disbursementPct": 85,
             "itemPct": 100,
             "prevQty": 0,
             "price": 300,
@@ -4249,6 +6010,58 @@
             "rowDate": "14/10/2026",
             "type": "تنفيذ",
             "unit": "م³"
+          },
+          {
+            "buildingNo": "154",
+            "currentQty": 60,
+            "deductions": 0,
+            "description": "سقف تانى",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 300,
+            "rowDate": "28/10/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "154",
+            "currentQty": 15,
+            "deductions": 0,
+            "description": "اعمدة تالت",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 300,
+            "rowDate": "4/11/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "154",
+            "currentQty": 60,
+            "deductions": 0,
+            "description": "سقف تالت",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 300,
+            "rowDate": "18/11/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "154",
+            "currentQty": 14,
+            "deductions": 0,
+            "description": "اعمدة رابع",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 300,
+            "rowDate": "25/11/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
           }
         ]
       },
@@ -4265,7 +6078,7 @@
             "currentQty": 160,
             "deductions": 0,
             "description": "قاعده مسلحه",
-            "disbursementPct": 75,
+            "disbursementPct": 85,
             "itemPct": 100,
             "prevQty": 0,
             "price": 300,
@@ -4337,6 +6150,45 @@
             "rowDate": "7/10/2026",
             "type": "تنفيذ",
             "unit": "م³"
+          },
+          {
+            "buildingNo": "153",
+            "currentQty": 60,
+            "deductions": 0,
+            "description": "سقف التانى",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 300,
+            "rowDate": "21/10/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "153",
+            "currentQty": 15,
+            "deductions": 0,
+            "description": "اعمد تالت",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 300,
+            "rowDate": "4/11/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "153",
+            "currentQty": 60,
+            "deductions": 0,
+            "description": "سقف تالت",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 300,
+            "rowDate": "18/11/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
           }
         ]
       },
@@ -4353,7 +6205,7 @@
             "currentQty": 160,
             "deductions": 0,
             "description": "قاعده مسلحه",
-            "disbursementPct": 75,
+            "disbursementPct": 85,
             "itemPct": 100,
             "prevQty": 0,
             "price": 300,
@@ -4412,6 +6264,58 @@
             "rowDate": "7/10/2026",
             "type": "تنفيذ",
             "unit": "م³"
+          },
+          {
+            "buildingNo": "151",
+            "currentQty": 15,
+            "deductions": 0,
+            "description": "اعمدة التانى",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 300,
+            "rowDate": "21/10/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "151",
+            "currentQty": 60,
+            "deductions": 0,
+            "description": "سقف تانى",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 300,
+            "rowDate": "4/11/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "151",
+            "currentQty": 15,
+            "deductions": 0,
+            "description": "اعمدة تالت",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 300,
+            "rowDate": "11/11/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          },
+          {
+            "buildingNo": "151",
+            "currentQty": 60,
+            "deductions": 0,
+            "description": "سقف التالت",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 300,
+            "rowDate": "25/11/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
           }
         ]
       },
@@ -4448,6 +6352,19 @@
             "rowDate": "14/10/2026",
             "type": "تنفيذ",
             "unit": "عدد"
+          },
+          {
+            "buildingNo": "",
+            "currentQty": 5,
+            "deductions": 0,
+            "description": "بلتات",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 90,
+            "rowDate": "28/10/2026",
+            "type": "تنفيذ",
+            "unit": "عدد"
           }
         ]
       },
@@ -4461,7 +6378,7 @@
         "rows": [
           {
             "buildingNo": "154",
-            "currentQty": 500,
+            "currentQty": 570,
             "deductions": 0,
             "description": "عزل القواعد المسلحه",
             "disbursementPct": 95,
@@ -4484,12 +6401,12 @@
         "rows": [
           {
             "buildingNo": "",
-            "currentQty": 4,
+            "currentQty": 2,
             "deductions": 0,
             "description": "خراطيم للسقف الواحد",
             "disbursementPct": 90,
             "itemPct": 100,
-            "prevQty": 14,
+            "prevQty": 28,
             "price": 1500,
             "rowDate": "1/10/2026",
             "type": "تنفيذ",
@@ -4507,7 +6424,7 @@
         "rows": [
           {
             "buildingNo": "153",
-            "currentQty": 500,
+            "currentQty": 570,
             "deductions": 0,
             "description": "عزل القواعد المسلحه",
             "disbursementPct": 95,
@@ -4517,6 +6434,19 @@
             "rowDate": "14/10/2026",
             "type": "تنفيذ",
             "unit": "م²"
+          },
+          {
+            "buildingNo": "153",
+            "currentQty": 1,
+            "deductions": 0,
+            "description": "عزل الاسفلتويد للعمارة الواحدة",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1500,
+            "rowDate": "2026/10/21",
+            "type": "تنفيذ",
+            "unit": "مقطوعية"
           }
         ]
       },
@@ -4553,7 +6483,7 @@
         "rows": [
           {
             "buildingNo": "151",
-            "currentQty": 500,
+            "currentQty": 570,
             "deductions": 0,
             "description": "عزل القواعد المسلحه",
             "disbursementPct": 95,
@@ -4632,6 +6562,19 @@
             "rowDate": "14/10/2026",
             "type": "تنفيذ",
             "unit": "م²"
+          },
+          {
+            "buildingNo": "176",
+            "currentQty": 0,
+            "deductions": 0,
+            "description": "عزل الاسفلتويد للعمارة الواحدة",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 1,
+            "price": 1500,
+            "rowDate": "21/10/2026",
+            "type": "تنفيذ",
+            "unit": "مقطوعية"
           }
         ]
       },
@@ -4666,6 +6609,19 @@
             "prevQty": 0,
             "price": 1500,
             "rowDate": "14/10/2026",
+            "type": "تنفيذ",
+            "unit": "مقطوعية"
+          },
+          {
+            "buildingNo": "175",
+            "currentQty": 1,
+            "deductions": 0,
+            "description": "خصم عزل الاسفلتويد للعمارة الواحدة",
+            "disbursementPct": 95,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": -1500,
+            "rowDate": "21/10/2026",
             "type": "تنفيذ",
             "unit": "مقطوعية"
           }
@@ -4776,14 +6732,14 @@
         "rows": [
           {
             "buildingNo": "153",
-            "currentQty": 0,
+            "currentQty": 90,
             "deductions": 0,
             "description": "مبانى لزوم قصية الردم ",
             "disbursementPct": 75,
             "itemPct": 100,
             "prevQty": 0,
-            "price": 0,
-            "rowDate": "14/10/2026",
+            "price": 350,
+            "rowDate": "21/10/2026",
             "type": "تنفيذ",
             "unit": "م³"
           }
@@ -4960,6 +6916,135 @@
             "rowDate": "14/10/2026",
             "type": "تنفيذ",
             "unit": "م³"
+          }
+        ]
+      },
+      {
+        "contractor": "عياد محود عبدالله",
+        "date": "2026/10/21",
+        "id": 1792607900404.5193,
+        "item": "لوادر",
+        "notes": "",
+        "number": 4
+      },
+      {
+        "contractor": "محمود محمد عبدالله",
+        "date": "2026/10/21",
+        "id": 1792608447148.981,
+        "item": "حفر",
+        "notes": "",
+        "number": 6,
+        "rows": [
+          {
+            "buildingNo": "",
+            "currentQty": 72,
+            "deductions": 0,
+            "description": "كلارك",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 80,
+            "rowDate": "21/10/2026",
+            "type": "تنفيذ",
+            "unit": "عدد"
+          },
+          {
+            "buildingNo": "",
+            "currentQty": 48,
+            "deductions": 0,
+            "description": "كلارك",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 80,
+            "rowDate": "28/10/2026",
+            "type": "تنفيذ",
+            "unit": "عدد"
+          },
+          {
+            "buildingNo": "",
+            "currentQty": 48,
+            "deductions": 0,
+            "description": "كلارك",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 80,
+            "rowDate": "11/11/2026",
+            "type": "تنفيذ",
+            "unit": "عدد"
+          },
+          {
+            "buildingNo": "",
+            "currentQty": 72,
+            "deductions": 0,
+            "description": "كلارك",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 80,
+            "rowDate": "18/11/2026",
+            "type": "تنفيذ",
+            "unit": "عدد"
+          },
+          {
+            "buildingNo": "",
+            "currentQty": 72,
+            "deductions": 0,
+            "description": "كلارك",
+            "disbursementPct": 100,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 80,
+            "rowDate": "25/11/2026",
+            "type": "تنفيذ",
+            "unit": "عدد"
+          }
+        ]
+      },
+      {
+        "contractor": "هشام شحاته احمد ع 151،174،175",
+        "date": "2026/11/25",
+        "id": 1795635163428.744,
+        "item": "حدادة مسلحة",
+        "notes": "",
+        "number": 10,
+        "rows": [
+          {
+            "buildingNo": "152",
+            "currentQty": 160,
+            "deductions": 0,
+            "description": "قاعده مسلحه",
+            "disbursementPct": 65,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 300,
+            "rowDate": "25/11/2026",
+            "type": "تنفيذ",
+            "unit": "م³"
+          }
+        ]
+      },
+      {
+        "contractor": "احمد حسن حسين ع 154،155،176",
+        "date": "2026/11/25",
+        "id": 1795635745487.7002,
+        "item": "نجارة مسلحة",
+        "notes": "",
+        "number": 4,
+        "rows": [
+          {
+            "buildingNo": "152",
+            "currentQty": 160,
+            "deductions": 0,
+            "description": "قاعده مسلحه",
+            "disbursementPct": 65,
+            "itemPct": 100,
+            "prevQty": 0,
+            "price": 1000,
+            "rowDate": "25/11/2026",
+            "type": "تنفيذ",
+            "unit": "م²"
           }
         ]
       }
@@ -6788,7 +8873,7 @@
         "notes": ""
       },
       {
-        "amount": 70000,
+        "amount": 60000,
         "checkNo": "100008258900/5631",
         "contractor": "صابر حسن",
         "createdAt": "2026-10-18T17:20:53.704Z",
@@ -6834,6 +8919,1016 @@
         "createdAt": "2026-10-18T17:22:29.228Z",
         "date": "2026/10/14",
         "id": 1792344149228.763,
+        "item": "توريد طوب طفلى",
+        "notes": ""
+      },
+      {
+        "amount": 7000,
+        "checkNo": "تحويل انستاباى",
+        "contractor": "مصطفى عبدالناصر محمد",
+        "createdAt": "2026-10-28T17:54:46.964Z",
+        "date": "2026/10/21",
+        "id": 1793210086964.3398,
+        "item": "اعمال فرمجه",
+        "notes": ""
+      },
+      {
+        "amount": 10000,
+        "checkNo": "5645",
+        "contractor": "محمود مبارك",
+        "createdAt": "2026-10-28T17:55:07.354Z",
+        "date": "2026/10/21",
+        "id": 1793210107354.018,
+        "item": "عزل",
+        "notes": ""
+      },
+      {
+        "amount": 3000,
+        "checkNo": "تحويل انستاباى",
+        "contractor": "علاء عبدالكريم",
+        "createdAt": "2026-10-28T17:55:23.639Z",
+        "date": "2026/10/21",
+        "id": 1793210123639.539,
+        "item": "نحاته",
+        "notes": ""
+      },
+      {
+        "amount": 80000,
+        "checkNo": "100008258822/5632",
+        "contractor": "محمود محمد عبدالله",
+        "createdAt": "2026-10-28T17:56:47.113Z",
+        "date": "21/10/2026",
+        "id": 1793210207113.653,
+        "item": "حفر",
+        "notes": ""
+      },
+      {
+        "amount": 25000,
+        "checkNo": "100008258823/5633",
+        "contractor": "عياد محود عبدالله",
+        "createdAt": "2026-10-28T17:57:35.529Z",
+        "date": "21/10/2026",
+        "id": 1793210255529.9077,
+        "item": "لوادر",
+        "notes": ""
+      },
+      {
+        "amount": 40000,
+        "checkNo": "100008258911",
+        "contractor": "احمد حسن حسين ع 154،155،176",
+        "createdAt": "2026-10-28T17:58:04.456Z",
+        "date": "21/10/2026",
+        "id": 1793210284456.335,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 40000,
+        "checkNo": "100008258910/5641",
+        "contractor": "احمد محمد انور ع 153",
+        "createdAt": "2026-10-28T17:58:33.627Z",
+        "date": "21/10/2026",
+        "id": 1793210313627.0647,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 50000,
+        "checkNo": "100008258909/7505",
+        "contractor": "مصطفى محمود ع 175",
+        "createdAt": "2026-10-28T18:00:04.986Z",
+        "date": "21/10/2026",
+        "id": 1793210404986.743,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 35000,
+        "checkNo": "100008258909/7505",
+        "contractor": "حماده ع 177",
+        "createdAt": "2026-10-28T18:00:37.481Z",
+        "date": "21/10/2026",
+        "id": 1793210437481.8835,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 25000,
+        "checkNo": "100008258821/5644",
+        "contractor": "عبدالعاطى سليم عبدالعاطى ع 151",
+        "createdAt": "2026-10-28T18:01:42.802Z",
+        "date": "21/10/2026",
+        "id": 1793210502802.9177,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 25000,
+        "checkNo": "100008258909/7506",
+        "contractor": "محمد برعى على ع 174",
+        "createdAt": "2026-10-28T18:02:17.167Z",
+        "date": "21/10/2026",
+        "id": 1793210537167.2295,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 20000,
+        "checkNo": "100008258916/7505",
+        "contractor": "رومانى حنا ع 178",
+        "createdAt": "2026-10-28T18:02:54.238Z",
+        "date": "21/10/2026",
+        "id": 1793210574238.8682,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 100000,
+        "checkNo": "100008258906/5640",
+        "contractor": "هشام شحاته احمد ع 151،174،175",
+        "createdAt": "2026-10-28T18:03:32.161Z",
+        "date": "21/10/2026",
+        "id": 1793210612161.1323,
+        "item": "حدادة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 20000,
+        "checkNo": "100008258824",
+        "contractor": "صابر حسن",
+        "createdAt": "2026-10-28T18:03:57.686Z",
+        "date": "21/10/2026",
+        "id": 1793210637686.41,
+        "item": "مباني",
+        "notes": ""
+      },
+      {
+        "amount": 70000,
+        "checkNo": "100008258915",
+        "contractor": "المتحده",
+        "createdAt": "2026-10-28T18:04:37.327Z",
+        "date": "21/10/2026",
+        "id": 1793210677327.2844,
+        "item": "توريدات كهربائيه",
+        "notes": ""
+      },
+      {
+        "amount": 2100000,
+        "checkNo": "تحويل بنكى (ائتمان)",
+        "contractor": "المدينه للصلب",
+        "createdAt": "2026-10-28T18:05:06.850Z",
+        "date": "21/10/2026",
+        "id": 1793210706850.8691,
+        "item": "توريد حديد تسليح",
+        "notes": ""
+      },
+      {
+        "amount": 750000,
+        "checkNo": "10000891115877/4650",
+        "contractor": "محطة بناء",
+        "createdAt": "2026-10-28T18:05:41.966Z",
+        "date": "21/10/2026",
+        "id": 1793210741966.0576,
+        "item": "توريد خرسانه جاهزه",
+        "notes": ""
+      },
+      {
+        "amount": 100000,
+        "checkNo": "100008258913/7510",
+        "contractor": "احمد داوود",
+        "createdAt": "2026-10-28T18:06:18.301Z",
+        "date": "21/10/2026",
+        "id": 1793210778301.3435,
+        "item": "توريد طوب طفلى",
+        "notes": ""
+      },
+      {
+        "amount": 100000,
+        "checkNo": "100008258914/5647",
+        "contractor": "محمود زيتون",
+        "createdAt": "2026-10-28T18:06:47.830Z",
+        "date": "21/10/2026",
+        "id": 1793210807830.0154,
+        "item": "توريد طوب اسمنتى",
+        "notes": ""
+      },
+      {
+        "amount": 300000,
+        "checkNo": "1000089115877/5650",
+        "contractor": "محمد يوسف",
+        "createdAt": "2026-10-28T18:07:20.427Z",
+        "date": "21/10/2026",
+        "id": 1793210840427.743,
+        "item": "توريد اسمنت",
+        "notes": ""
+      },
+      {
+        "amount": 8000,
+        "checkNo": "تحويل انستاباى",
+        "contractor": "مصطفى عبدالناصر محمد",
+        "createdAt": "2026-11-04T17:55:26.940Z",
+        "date": "2026/10/28",
+        "id": 1793814926940.237,
+        "item": "اعمال فرمجه",
+        "notes": ""
+      },
+      {
+        "amount": 150000,
+        "checkNo": "100008258844/7523",
+        "contractor": "محمود محمد عبدالله",
+        "createdAt": "2026-11-04T17:56:56.266Z",
+        "date": "28/10/2026",
+        "id": 1793815016266.5408,
+        "item": "حفر",
+        "notes": ""
+      },
+      {
+        "amount": 50000,
+        "checkNo": "100008258847/7524",
+        "contractor": "عياد محود عبدالله",
+        "createdAt": "2026-11-04T17:57:52.288Z",
+        "date": "28/10/2026",
+        "id": 1793815072288.8945,
+        "item": "لوادر",
+        "notes": ""
+      },
+      {
+        "amount": 10000,
+        "checkNo": "100008258846/7525",
+        "contractor": "عيد عواد",
+        "createdAt": "2026-11-04T17:59:27.853Z",
+        "date": "28/10/2026",
+        "id": 1793815167853.6033,
+        "item": "لوادر",
+        "notes": ""
+      },
+      {
+        "amount": 150000,
+        "checkNo": "100008258837/7531",
+        "contractor": "احمد حسن حسين ع 154،155،176",
+        "createdAt": "2026-11-04T18:00:02.582Z",
+        "date": "28/10/2026",
+        "id": 1793815202582.562,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 50000,
+        "checkNo": "100008258838/7532",
+        "contractor": "عبدالعاطى سليم عبدالعاطى ع 151",
+        "createdAt": "2026-11-04T18:00:32.375Z",
+        "date": "28/10/2026",
+        "id": 1793815232375.2966,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 50000,
+        "checkNo": "100008258835/7529",
+        "contractor": "محمد برعى على ع 174",
+        "createdAt": "2026-11-04T18:01:09.243Z",
+        "date": "28/10/2026",
+        "id": 1793815269243.0059,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 25000,
+        "checkNo": "100008258836/7528",
+        "contractor": "مصطفى محمود ع 175",
+        "createdAt": "2026-11-04T18:01:38.490Z",
+        "date": "28/10/2026",
+        "id": 1793815298490.099,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 20000,
+        "checkNo": "100008258836/7530",
+        "contractor": "رومانى حنا ع 178",
+        "createdAt": "2026-11-04T18:02:10.117Z",
+        "date": "28/10/2026",
+        "id": 1793815330117.038,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 15000,
+        "checkNo": "100008258841/7534",
+        "contractor": "حماده ع 177",
+        "createdAt": "2026-11-04T18:02:42.361Z",
+        "date": "28/10/2026",
+        "id": 1793815362361.5935,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 15000,
+        "checkNo": "100008258840/7533",
+        "contractor": "احمد محمد انور ع 153",
+        "createdAt": "2026-11-04T18:03:24.691Z",
+        "date": "28/10/2026",
+        "id": 1793815404691.0598,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 50000,
+        "checkNo": "100008258834/7535",
+        "contractor": "هشام شحاته احمد ع 151،174،175",
+        "createdAt": "2026-11-04T18:04:10.840Z",
+        "date": "28/10/2026",
+        "id": 1793815450840.283,
+        "item": "حدادة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 13000,
+        "checkNo": "100008258842/7519",
+        "contractor": "حمدى احمد حسن",
+        "createdAt": "2026-11-04T18:04:42.357Z",
+        "date": "28/10/2026",
+        "id": 1793815482357.39,
+        "item": "كهرباء",
+        "notes": ""
+      },
+      {
+        "amount": 500000,
+        "checkNo": "تحويل بنكى (ائتمان)",
+        "contractor": "محطة بناء",
+        "createdAt": "2026-11-04T18:05:37.452Z",
+        "date": "28/10/2026",
+        "id": 1793815537452.9055,
+        "item": "توريد خرسانه جاهزه",
+        "notes": ""
+      },
+      {
+        "amount": 50000,
+        "checkNo": "100008258848/7526",
+        "contractor": "احمد داوود",
+        "createdAt": "2026-11-04T18:06:17.985Z",
+        "date": "28/10/2026",
+        "id": 1793815577985.7107,
+        "item": "توريد طوب طفلى",
+        "notes": ""
+      },
+      {
+        "amount": 150000,
+        "checkNo": "100008258845/7527",
+        "contractor": "محمود زيتون",
+        "createdAt": "2026-11-04T18:06:58.701Z",
+        "date": "28/10/2026",
+        "id": 1793815618701.05,
+        "item": "توريد طوب اسمنتى",
+        "notes": ""
+      },
+      {
+        "amount": 5000,
+        "checkNo": "",
+        "contractor": "رومانى حنا ع 178",
+        "createdAt": "2026-11-09T06:34:45.218Z",
+        "date": "2026/11/5",
+        "id": 1794206085218.9548,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 6000,
+        "checkNo": "",
+        "contractor": "مصطفى عبدالناصر محمد",
+        "createdAt": "2026-11-09T06:35:08.913Z",
+        "date": "2026/11/5",
+        "id": 1794206108913.592,
+        "item": "اعمال فرمجه",
+        "notes": ""
+      },
+      {
+        "amount": 5000,
+        "checkNo": "",
+        "contractor": "محمود مبارك",
+        "createdAt": "2026-11-09T06:35:22.429Z",
+        "date": "2026/11/5",
+        "id": 1794206122429.6306,
+        "item": "عزل",
+        "notes": ""
+      },
+      {
+        "amount": 75000,
+        "checkNo": "",
+        "contractor": "محمود محمد عبدالله",
+        "createdAt": "2026-11-09T06:35:40.857Z",
+        "date": "2026/11/5",
+        "id": 1794206140857.303,
+        "item": "حفر",
+        "notes": ""
+      },
+      {
+        "amount": 25000,
+        "checkNo": "",
+        "contractor": "عياد محود عبدالله",
+        "createdAt": "2026-11-09T06:35:58.277Z",
+        "date": "2026/11/5",
+        "id": 1794206158277.334,
+        "item": "لوادر",
+        "notes": ""
+      },
+      {
+        "amount": 40000,
+        "checkNo": "",
+        "contractor": "احمد حسن حسين ع 154،155،176",
+        "createdAt": "2026-11-09T06:36:13.352Z",
+        "date": "2026/11/5",
+        "id": 1794206173352.2466,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 30000,
+        "checkNo": "",
+        "contractor": "مصطفى محمود ع 175",
+        "createdAt": "2026-11-09T06:36:38.280Z",
+        "date": "2026/11/5",
+        "id": 1794206198280.7354,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 25000,
+        "checkNo": "",
+        "contractor": "احمد محمد انور ع 153",
+        "createdAt": "2026-11-09T06:36:56.066Z",
+        "date": "2026/11/5",
+        "id": 1794206216066.405,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 25000,
+        "checkNo": "",
+        "contractor": "حماده ع 177",
+        "createdAt": "2026-11-09T06:37:11.739Z",
+        "date": "2026/11/5",
+        "id": 1794206231739.0808,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 25000,
+        "checkNo": "",
+        "contractor": "محمد برعى على ع 174",
+        "createdAt": "2026-11-09T06:37:33.181Z",
+        "date": "2026/11/5",
+        "id": 1794206253181.3286,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 15000,
+        "checkNo": "",
+        "contractor": "عبدالعاطى سليم عبدالعاطى ع 151",
+        "createdAt": "2026-11-09T06:37:56.528Z",
+        "date": "2026/11/5",
+        "id": 1794206276528.1277,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 75000,
+        "checkNo": "",
+        "contractor": "هشام شحاته احمد ع 151،174،175",
+        "createdAt": "2026-11-09T06:38:10.821Z",
+        "date": "2026/11/5",
+        "id": 1794206290821.0662,
+        "item": "حدادة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 20000,
+        "checkNo": "",
+        "contractor": "صابر حسن",
+        "createdAt": "2026-11-09T06:38:28.789Z",
+        "date": "2026/11/05",
+        "id": 1794206308789.9893,
+        "item": "مباني",
+        "notes": ""
+      },
+      {
+        "amount": 3000000,
+        "checkNo": "",
+        "contractor": "المدينه للصلب",
+        "createdAt": "2026-11-09T06:38:47.989Z",
+        "date": "2026/11/5",
+        "id": 1794206327989.1047,
+        "item": "توريد حديد تسليح",
+        "notes": ""
+      },
+      {
+        "amount": 500000,
+        "checkNo": "",
+        "contractor": "محطة بناء",
+        "createdAt": "2026-11-09T06:39:04.461Z",
+        "date": "2026/11/5",
+        "id": 1794206344461.0986,
+        "item": "توريد خرسانه جاهزه",
+        "notes": ""
+      },
+      {
+        "amount": 50000,
+        "checkNo": "",
+        "contractor": "المتحده",
+        "createdAt": "2026-11-09T06:39:30.925Z",
+        "date": "2026/11/5",
+        "id": 1794206370925.9204,
+        "item": "توريدات كهربائيه",
+        "notes": ""
+      },
+      {
+        "amount": 100000,
+        "checkNo": "",
+        "contractor": "محمود زيتون",
+        "createdAt": "2026-11-09T06:39:57.817Z",
+        "date": "2026/11/5",
+        "id": 1794206397817.7395,
+        "item": "توريد طوب اسمنتى",
+        "notes": ""
+      },
+      {
+        "amount": 6000,
+        "checkNo": "تحويل انستاباى",
+        "contractor": "مصطفى عبدالناصر محمد",
+        "createdAt": "2026-11-18T17:09:42.061Z",
+        "date": "2026/11/12",
+        "id": 1795021782061.4607,
+        "item": "اعمال فرمجه",
+        "notes": ""
+      },
+      {
+        "amount": 5000,
+        "checkNo": "10604",
+        "contractor": "حمدى احمد حسن",
+        "createdAt": "2026-11-18T17:10:03.140Z",
+        "date": "2026/11/12",
+        "id": 1795021803140.3093,
+        "item": "كهرباء",
+        "notes": ""
+      },
+      {
+        "amount": 10000,
+        "checkNo": "7594",
+        "contractor": "حماده ع 177",
+        "createdAt": "2026-11-18T17:10:27.643Z",
+        "date": "2026/11/12",
+        "id": 1795021827643.6758,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 10000,
+        "checkNo": "7598",
+        "contractor": "رومانى حنا ع 178",
+        "createdAt": "2026-11-18T17:10:46.162Z",
+        "date": "2026/11/12",
+        "id": 1795021846162.7925,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 3000,
+        "checkNo": "7594",
+        "contractor": "محمود مبارك",
+        "createdAt": "2026-11-18T17:11:05.175Z",
+        "date": "2026/11/12",
+        "id": 1795021865175.87,
+        "item": "عزل",
+        "notes": ""
+      },
+      {
+        "amount": 150000,
+        "checkNo": "100008258785/7590",
+        "contractor": "محمود محمد عبدالله",
+        "createdAt": "2026-11-18T17:12:36.242Z",
+        "date": "2026/11/12",
+        "id": 1795021956242.2417,
+        "item": "حفر",
+        "notes": ""
+      },
+      {
+        "amount": 50000,
+        "checkNo": "100008258793/7591",
+        "contractor": "عياد محود عبدالله",
+        "createdAt": "2026-11-18T17:13:24.274Z",
+        "date": "2026/11/12",
+        "id": 1795022004274.348,
+        "item": "لوادر",
+        "notes": ""
+      },
+      {
+        "amount": 150000,
+        "checkNo": "100008258788/7595",
+        "contractor": "احمد حسن حسين ع 154،155،176",
+        "createdAt": "2026-11-18T17:13:53.426Z",
+        "date": "2026/11/12",
+        "id": 1795022033426.147,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 40000,
+        "checkNo": "100008258787/7592",
+        "contractor": "مصطفى محمود ع 175",
+        "createdAt": "2026-11-18T17:14:29.138Z",
+        "date": "2026/11/12",
+        "id": 1795022069138.9875,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 20000,
+        "checkNo": "100008258786/7593",
+        "contractor": "محمد برعى على ع 174",
+        "createdAt": "2026-11-18T17:15:01.199Z",
+        "date": "2026/11/12",
+        "id": 1795022101199.0134,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 15000,
+        "checkNo": "100008258790/7596",
+        "contractor": "احمد محمد انور ع 153",
+        "createdAt": "2026-11-18T17:15:56.826Z",
+        "date": "2026/11/12",
+        "id": 1795022156826.715,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 15000,
+        "checkNo": "100008258791/7597",
+        "contractor": "عبدالعاطى سليم عبدالعاطى ع 151",
+        "createdAt": "2026-11-18T17:16:28.280Z",
+        "date": "2026/11/12",
+        "id": 1795022188280.4453,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 50000,
+        "checkNo": "100008258779/10601",
+        "contractor": "هشام شحاته احمد ع 151،174،175",
+        "createdAt": "2026-11-18T17:17:04.882Z",
+        "date": "2026/11/12",
+        "id": 1795022224882.7715,
+        "item": "حدادة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 20000,
+        "checkNo": "100008258794/10602",
+        "contractor": "صابر حسن",
+        "createdAt": "2026-11-18T17:17:34.494Z",
+        "date": "2026/11/12",
+        "id": 1795022254494.777,
+        "item": "مباني",
+        "notes": ""
+      },
+      {
+        "amount": 1000000,
+        "checkNo": "100008258780/7589",
+        "contractor": "محطة بناء",
+        "createdAt": "2026-11-18T17:18:32.046Z",
+        "date": "2026/11/12",
+        "id": 1795022312046.4958,
+        "item": "توريد خرسانه جاهزه",
+        "notes": ""
+      },
+      {
+        "amount": 75000,
+        "checkNo": "100008258792/10606",
+        "contractor": "محمود زيتون",
+        "createdAt": "2026-11-18T17:19:07.396Z",
+        "date": "2026/11/12",
+        "id": 1795022347396.2937,
+        "item": "توريد طوب اسمنتى",
+        "notes": ""
+      },
+      {
+        "amount": 3000,
+        "checkNo": "تحويل انستاباى",
+        "contractor": "مصطفى عبدالناصر محمد",
+        "createdAt": "2026-11-25T17:39:49.792Z",
+        "date": "19/11/2026",
+        "id": 1795628389792.741,
+        "item": "اعمال فرمجه",
+        "notes": ""
+      },
+      {
+        "amount": 5000,
+        "checkNo": "",
+        "contractor": "محمود مبارك",
+        "createdAt": "2026-11-25T17:40:08.823Z",
+        "date": "19/11/2026",
+        "id": 1795628408823.0334,
+        "item": "عزل",
+        "notes": ""
+      },
+      {
+        "amount": 70000,
+        "checkNo": "100008258800/10609",
+        "contractor": "محمود محمد عبدالله",
+        "createdAt": "2026-11-25T17:57:47.210Z",
+        "date": "19/11/2026",
+        "id": 1795629467210.131,
+        "item": "حفر",
+        "notes": ""
+      },
+      {
+        "amount": 20000,
+        "checkNo": "100008258812/10610",
+        "contractor": "عياد محود عبدالله",
+        "createdAt": "2026-11-25T17:58:45.895Z",
+        "date": "19/11/2026",
+        "id": 1795629525895.0986,
+        "item": "لوادر",
+        "notes": ""
+      },
+      {
+        "amount": 50000,
+        "checkNo": "100008258806/10611",
+        "contractor": "احمد حسن حسين ع 154،155،176",
+        "createdAt": "2026-11-25T17:59:25.103Z",
+        "date": "19/11/2026",
+        "id": 1795629565103.098,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 35000,
+        "checkNo": "100008258804/10621",
+        "contractor": "محمد برعى على ع 174",
+        "createdAt": "2026-11-25T18:00:12.754Z",
+        "date": "19/11/2026",
+        "id": 1795629612754.8674,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 30000,
+        "checkNo": "100008258808/10612",
+        "contractor": "حماده ع 177",
+        "createdAt": "2026-11-25T18:00:45.873Z",
+        "date": "19/11/2026",
+        "id": 1795629645873.8757,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 25000,
+        "checkNo": "100008258805/10613",
+        "contractor": "احمد محمد انور ع 153",
+        "createdAt": "2026-11-25T18:01:32.335Z",
+        "date": "19/11/2026",
+        "id": 1795629692335.6294,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 25000,
+        "checkNo": "100008258807/10614",
+        "contractor": "عبدالعاطى سليم عبدالعاطى ع 151",
+        "createdAt": "2026-11-25T18:02:17.784Z",
+        "date": "19/11/2026",
+        "id": 1795629737784.688,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 20000,
+        "checkNo": "100008258809/10622",
+        "contractor": "رومانى حنا ع 178",
+        "createdAt": "2026-11-25T18:03:05.144Z",
+        "date": "19/11/2026",
+        "id": 1795629785144.5317,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 15000,
+        "checkNo": "100008258810/10623",
+        "contractor": "مصطفى محمود ع 175",
+        "createdAt": "2026-11-25T18:03:43.400Z",
+        "date": "19/11/2026",
+        "id": 1795629823400.4934,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 75000,
+        "checkNo": "100008258803/10620",
+        "contractor": "هشام شحاته احمد ع 151،174،175",
+        "createdAt": "2026-11-25T18:04:20.693Z",
+        "date": "19/11/2026",
+        "id": 1795629860693.9888,
+        "item": "حدادة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 25000,
+        "checkNo": "100008258813/10634",
+        "contractor": "صابر حسن",
+        "createdAt": "2026-11-25T18:05:14.336Z",
+        "date": "19/11/2026",
+        "id": 1795629914336.5474,
+        "item": "مباني",
+        "notes": ""
+      },
+      {
+        "amount": 2185000,
+        "checkNo": "تحويل بنكى (ائتمان)",
+        "contractor": "المدينه للصلب",
+        "createdAt": "2026-11-25T18:06:03.076Z",
+        "date": "19/11/2026",
+        "id": 1795629963076.945,
+        "item": "توريد حديد تسليح",
+        "notes": ""
+      },
+      {
+        "amount": 500000,
+        "checkNo": "100008258798/10635",
+        "contractor": "محطة بناء",
+        "createdAt": "2026-11-25T18:07:11.308Z",
+        "date": "19/11/2026",
+        "id": 1795630031308.9426,
+        "item": "توريد خرسانه جاهزه",
+        "notes": ""
+      },
+      {
+        "amount": 125000,
+        "checkNo": "",
+        "contractor": "محمود زيتون",
+        "createdAt": "2026-11-25T18:07:56.482Z",
+        "date": "19/11/2026",
+        "id": 1795630076482.4863,
+        "item": "توريد طوب اسمنتى",
+        "notes": ""
+      },
+      {
+        "amount": 80000,
+        "checkNo": "100008258801/10633",
+        "contractor": "المتحده",
+        "createdAt": "2026-11-25T18:08:36.843Z",
+        "date": "19/11/2026",
+        "id": 1795630116843.6638,
+        "item": "توريدات كهربائيه",
+        "notes": ""
+      },
+      {
+        "amount": 10000,
+        "checkNo": "تحويل انستاباى",
+        "contractor": "محمد برعى على ع 174",
+        "createdAt": "2026-11-28T12:39:55.719Z",
+        "date": "26/11/2026",
+        "id": 1795869595719.2263,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 10000,
+        "checkNo": "تحويل انستاباى",
+        "contractor": "احمد محمد انور ع 153",
+        "createdAt": "2026-11-28T12:40:16.496Z",
+        "date": "26/11/2026",
+        "id": 1795869616496.6611,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 10000,
+        "checkNo": "تحويل انستاباى",
+        "contractor": "حماده ع 177",
+        "createdAt": "2026-11-28T12:40:34.351Z",
+        "date": "26/11/2026",
+        "id": 1795869634351.4075,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 10000,
+        "checkNo": "تحويل انستاباى",
+        "contractor": "رومانى حنا ع 178",
+        "createdAt": "2026-11-28T12:41:02.043Z",
+        "date": "26/11/2026",
+        "id": 1795869662042.7256,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 3000,
+        "checkNo": "تحويل انستاباى",
+        "contractor": "مصطفى عبدالناصر محمد",
+        "createdAt": "2026-11-28T12:41:43.204Z",
+        "date": "26/11/2026",
+        "id": 1795869703204.8062,
+        "item": "اعمال فرمجه",
+        "notes": ""
+      },
+      {
+        "amount": 125000,
+        "checkNo": "100008258735/10640",
+        "contractor": "محمود محمد عبدالله",
+        "createdAt": "2026-11-28T12:42:16.674Z",
+        "date": "26/11/2026",
+        "id": 1795869736674.0667,
+        "item": "حفر",
+        "notes": ""
+      },
+      {
+        "amount": 50000,
+        "checkNo": "100008258736/10641",
+        "contractor": "عياد محود عبدالله",
+        "createdAt": "2026-11-28T12:42:36.742Z",
+        "date": "26/11/2026",
+        "id": 1795869756742.0134,
+        "item": "لوادر",
+        "notes": ""
+      },
+      {
+        "amount": 100000,
+        "checkNo": "100008258727/10645",
+        "contractor": "احمد حسن حسين ع 154،155،176",
+        "createdAt": "2026-11-28T12:43:02.604Z",
+        "date": "26/11/2026",
+        "id": 1795869782604.7083,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 25000,
+        "checkNo": "100008258726/10401",
+        "contractor": "مصطفى محمود ع 175",
+        "createdAt": "2026-11-28T12:43:39.572Z",
+        "date": "26/11/2026",
+        "id": 1795869819572.6707,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 20000,
+        "checkNo": "100008258728/10402",
+        "contractor": "عبدالعاطى سليم عبدالعاطى ع 151",
+        "createdAt": "2026-11-28T12:44:03.466Z",
+        "date": "26/11/2026",
+        "id": 1795869843466.298,
+        "item": "نجارة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 50000,
+        "checkNo": "100008258734/10403",
+        "contractor": "هشام شحاته احمد ع 151،174،175",
+        "createdAt": "2026-11-28T12:44:27.525Z",
+        "date": "26/11/2026",
+        "id": 1795869867525.1133,
+        "item": "حدادة مسلحة",
+        "notes": ""
+      },
+      {
+        "amount": 25000,
+        "checkNo": "100008258731/10644",
+        "contractor": "صابر حسن",
+        "createdAt": "2026-11-28T12:44:53.166Z",
+        "date": "26/11/2026",
+        "id": 1795869893166.9915,
+        "item": "مباني",
+        "notes": ""
+      },
+      {
+        "amount": 500000,
+        "checkNo": "100008258733/10646",
+        "contractor": "محطة بناء",
+        "createdAt": "2026-11-28T12:45:17.803Z",
+        "date": "26/11/2026",
+        "id": 1795869917803.9663,
+        "item": "توريد خرسانه جاهزه",
+        "notes": ""
+      },
+      {
+        "amount": 100000,
+        "checkNo": "100008258729/10649",
+        "contractor": "محمود زيتون",
+        "createdAt": "2026-11-28T12:45:49.913Z",
+        "date": "26/11/2026",
+        "id": 1795869949913.274,
+        "item": "توريد طوب اسمنتى",
+        "notes": ""
+      },
+      {
+        "amount": 75000,
+        "checkNo": "100008258732/10637",
+        "contractor": "احمد داوود",
+        "createdAt": "2026-11-28T12:46:19.744Z",
+        "date": "26/11/2026",
+        "id": 1795869979744.619,
         "item": "توريد طوب طفلى",
         "notes": ""
       }
@@ -7439,7 +10534,7 @@
             "supplierQty": 0
           },
           {
-            "content": "",
+            "content": "350",
             "element": "اعمدة تانى ع 174",
             "price": 2430,
             "productCode": "",
@@ -7449,7 +10544,7 @@
             "supplierQty": 0
           },
           {
-            "content": "",
+            "content": "350",
             "element": "اعمدة تالت ع 175",
             "price": 2430,
             "productCode": "",
@@ -7460,7 +10555,7 @@
           },
           {
             "content": "350",
-            "element": "",
+            "element": "اعمدة تانى ع 176",
             "price": 2430,
             "productCode": "",
             "qty": 18,
@@ -7481,7 +10576,7 @@
           {
             "content": "350",
             "element": "اعمدة تانى ع 154",
-            "price": 2480,
+            "price": 2430,
             "productCode": "",
             "qty": 16,
             "rowDate": "14/10/2026",
@@ -7489,13 +10584,383 @@
             "supplierQty": 0
           },
           {
-            "content": "",
+            "content": "350",
             "element": "خصم على حساب محمود عيد  نظير اعمال السائق",
             "price": 25000,
             "productCode": "",
             "qty": 1,
             "rowDate": "14/10/2026",
+            "strength": "250",
+            "supplierQty": 0
+          },
+          {
+            "content": "350",
+            "element": "اعمدة تانى ع 151",
+            "price": 2430,
+            "productCode": "",
+            "qty": 18,
+            "rowDate": "2026/10/21",
+            "strength": "250",
+            "supplierQty": 0
+          },
+          {
+            "content": "350",
+            "element": "اعمدة خامس ع 155",
+            "price": 2430,
+            "productCode": "",
+            "qty": 16,
+            "rowDate": "2026/10/21",
+            "strength": "250",
+            "supplierQty": 0
+          },
+          {
+            "content": "350",
+            "element": "سقف تانى ع 174",
+            "price": 2430,
+            "productCode": "",
+            "qty": 61,
+            "rowDate": "2026/10/21",
+            "strength": "250",
+            "supplierQty": 0
+          },
+          {
+            "content": "350",
+            "element": "سقف ارضى ع 177",
+            "price": 2430,
+            "productCode": "",
+            "qty": 65,
+            "rowDate": "2026/10/21",
+            "strength": "250",
+            "supplierQty": 0
+          },
+          {
+            "content": "350",
+            "element": "سقف تانى ع 176",
+            "price": 2430,
+            "productCode": "",
+            "qty": 63,
+            "rowDate": "2026/10/21",
+            "strength": "250",
+            "supplierQty": 0
+          },
+          {
+            "content": "350",
+            "element": "سقف تانى ع 153",
+            "price": 2430,
+            "productCode": "",
+            "qty": 63,
+            "rowDate": "2026/10/21",
+            "strength": "250",
+            "supplierQty": 0
+          },
+          {
+            "content": "350",
+            "element": "سقف تالت ع 175",
+            "price": 2430,
+            "productCode": "",
+            "qty": 62.5,
+            "rowDate": "2026/10/21",
+            "strength": "250",
+            "supplierQty": 0
+          },
+          {
+            "content": "350",
+            "element": "سقف تانى ع 154",
+            "price": 2430,
+            "productCode": "",
+            "qty": 64,
+            "rowDate": "2026/10/28",
+            "strength": "250",
+            "supplierQty": 0
+          },
+          {
+            "content": "350",
+            "element": "اعمدة تالت ع 174",
+            "price": 2430,
+            "productCode": "",
+            "qty": 16,
+            "rowDate": "2026/10/28",
+            "strength": "250",
+            "supplierQty": 0
+          },
+          {
+            "content": "350",
+            "element": "اعمدة رابع ع 175",
+            "price": 2430,
+            "productCode": "",
+            "qty": 16,
+            "rowDate": "2026/10/28",
+            "strength": "250",
+            "supplierQty": 0
+          },
+          {
+            "content": "350",
+            "element": "اعمدة تالت ع 176",
+            "price": 2430,
+            "productCode": "",
+            "qty": 17,
+            "rowDate": "2026/10/28",
+            "strength": "250",
+            "supplierQty": 0
+          },
+          {
+            "content": "350",
+            "element": "سقف خامس ع 155",
+            "price": 2430,
+            "productCode": "",
+            "qty": 63,
+            "rowDate": "2026/10/28",
+            "strength": "250",
+            "supplierQty": 0
+          },
+          {
+            "content": "350",
+            "element": "سقف الارضى ع 178",
+            "price": 2430,
+            "productCode": "",
+            "qty": 66,
+            "rowDate": "2026/11/04",
+            "strength": "250",
+            "supplierQty": 0
+          },
+          {
+            "content": "350",
+            "element": "اعمدة اول ع 177",
+            "price": 2430,
+            "productCode": "",
+            "qty": 18,
+            "rowDate": "2026/11/04",
+            "strength": "250",
+            "supplierQty": 0
+          },
+          {
+            "content": "350",
+            "element": "سقف تانى ع 151",
+            "price": 2430,
+            "productCode": "",
+            "qty": 63,
+            "rowDate": "2026/11/04",
+            "strength": "250",
+            "supplierQty": 0
+          },
+          {
+            "content": "350",
+            "element": "اعمدة تالت ع 153",
+            "price": 2430,
+            "productCode": "",
+            "qty": 17,
+            "rowDate": "2026/11/04",
+            "strength": "250",
+            "supplierQty": 0
+          },
+          {
+            "content": "350",
+            "element": "اعمدة تالت ع 154",
+            "price": 2430,
+            "productCode": "",
+            "qty": 16,
+            "rowDate": "2026/11/04",
+            "strength": "250",
+            "supplierQty": 0
+          },
+          {
+            "content": "350",
+            "element": "سقف تالت ع 174",
+            "price": 2430,
+            "productCode": "",
+            "qty": 62,
+            "rowDate": "2026/11/04",
+            "strength": "250",
+            "supplierQty": 0
+          },
+          {
+            "content": "350",
+            "element": "دروه ع 155",
+            "price": 2430,
+            "productCode": "",
+            "qty": 10,
+            "rowDate": "2026/11/04",
+            "strength": "250",
+            "supplierQty": 0
+          },
+          {
+            "content": "300",
+            "element": "دكه ع 155",
+            "price": 0,
+            "productCode": "",
+            "qty": 24,
+            "rowDate": "2026/11/04",
             "strength": "",
+            "supplierQty": 0
+          },
+          {
+            "content": "",
+            "element": "خصم ضريبة الخصم و الاضافه",
+            "price": -77035,
+            "productCode": "",
+            "qty": 1,
+            "rowDate": "2026/11/09",
+            "strength": "",
+            "supplierQty": 0
+          },
+          {
+            "content": "350",
+            "element": "اعمدة رابع ع 174",
+            "price": 2430,
+            "productCode": "",
+            "qty": 16,
+            "rowDate": "2026/11/11",
+            "strength": "250",
+            "supplierQty": 0
+          },
+          {
+            "content": "350",
+            "element": "اعمدة تالت ع 151",
+            "price": 2430,
+            "productCode": "",
+            "qty": 16,
+            "rowDate": "2026/11/11",
+            "strength": "250",
+            "supplierQty": 0
+          },
+          {
+            "content": "350",
+            "element": "سقف تالت ع 176",
+            "price": 2430,
+            "productCode": "",
+            "qty": 60,
+            "rowDate": "2026/11/11",
+            "strength": "250",
+            "supplierQty": 0
+          },
+          {
+            "content": "350",
+            "element": "سقف رابع ع 175",
+            "price": 2430,
+            "productCode": "",
+            "qty": 66,
+            "rowDate": "2026/11/11",
+            "strength": "250",
+            "supplierQty": 0
+          },
+          {
+            "content": "350",
+            "element": "اعمدة اول ع 178",
+            "price": 2430,
+            "productCode": "",
+            "qty": 19,
+            "rowDate": "2026/11/11",
+            "strength": "250",
+            "supplierQty": 0
+          },
+          {
+            "content": "350",
+            "element": "سقف تالت ع 154",
+            "price": 2430,
+            "productCode": "",
+            "qty": 65,
+            "rowDate": "2026/11/18",
+            "strength": "250",
+            "supplierQty": 0
+          },
+          {
+            "content": "350",
+            "element": "سقف تالت ع 153",
+            "price": 2430,
+            "productCode": "",
+            "qty": 70,
+            "rowDate": "2026/11/18",
+            "strength": "250",
+            "supplierQty": 0
+          },
+          {
+            "content": "350",
+            "element": "خصم نظير تكعيبات",
+            "price": -2430,
+            "productCode": "",
+            "qty": 7,
+            "rowDate": "2026/11/18",
+            "strength": "250",
+            "supplierQty": 0
+          },
+          {
+            "content": "350",
+            "element": "",
+            "price": 2430,
+            "productCode": "",
+            "qty": 17,
+            "rowDate": "2026/11/25",
+            "strength": "250",
+            "supplierQty": 0
+          },
+          {
+            "content": "350",
+            "element": "اعمدة رابع ع 176",
+            "price": 2430,
+            "productCode": "",
+            "qty": 18,
+            "rowDate": "2026/11/25",
+            "strength": "250",
+            "supplierQty": 0
+          },
+          {
+            "content": "350",
+            "element": "اعمدة اول ع 177",
+            "price": 2430,
+            "productCode": "",
+            "qty": 64,
+            "rowDate": "2026/11/25",
+            "strength": "250",
+            "supplierQty": 0
+          },
+          {
+            "content": "350",
+            "element": "قاعده مسلحه ع 152",
+            "price": 2430,
+            "productCode": "",
+            "qty": 167,
+            "rowDate": "2026/11/25",
+            "strength": "250",
+            "supplierQty": 0
+          },
+          {
+            "content": "300",
+            "element": "دكة ع 175",
+            "price": 0,
+            "productCode": "",
+            "qty": 32,
+            "rowDate": "2026/11/25",
+            "strength": "",
+            "supplierQty": 0
+          },
+          {
+            "content": "300",
+            "element": "اعمدة رابع ع 154",
+            "price": 2430,
+            "productCode": "",
+            "qty": 16,
+            "rowDate": "2026/11/25",
+            "strength": "250",
+            "supplierQty": 0
+          },
+          {
+            "content": "300",
+            "element": "سقف تالت ع 151",
+            "price": 2430,
+            "productCode": "",
+            "qty": 63,
+            "rowDate": "2026/11/25",
+            "strength": "250",
+            "supplierQty": 0
+          },
+          {
+            "content": "350",
+            "element": "خصم نظير هالك",
+            "price": -2430,
+            "productCode": "",
+            "qty": 1,
+            "rowDate": "2026/11/25",
+            "strength": "250",
             "supplierQty": 0
           }
         ],
@@ -7573,6 +11038,56 @@
             "productCode": "",
             "qty": 70.46,
             "rowDate": "7/10/2026",
+            "unit": "طن"
+          },
+          {
+            "description": "توريد حديد ",
+            "discounts": 0,
+            "invoiceNo": "12539",
+            "price": 39000,
+            "productCode": "",
+            "qty": 78.64,
+            "rowDate": "22/10/2026",
+            "unit": "طن"
+          },
+          {
+            "description": "توريد حديد ",
+            "discounts": 0,
+            "invoiceNo": "12983",
+            "price": 39880,
+            "productCode": "",
+            "qty": 46.2,
+            "rowDate": "7/11/2026",
+            "unit": "طن"
+          },
+          {
+            "description": "توريد حديد ",
+            "discounts": 0,
+            "invoiceNo": "13105",
+            "price": 39880,
+            "productCode": "",
+            "qty": 6.13,
+            "rowDate": "10/11/2026",
+            "unit": "طن"
+          },
+          {
+            "description": "خصم نظير دفع المبلغ للسائق",
+            "discounts": 0,
+            "invoiceNo": "",
+            "price": -2000,
+            "productCode": "",
+            "qty": 1,
+            "rowDate": "10/11/2026",
+            "unit": "عدد"
+          },
+          {
+            "description": "توريد حديد ",
+            "discounts": 0,
+            "invoiceNo": "13407",
+            "price": 40000,
+            "productCode": "",
+            "qty": 31.41,
+            "rowDate": "21/11/2026",
             "unit": "طن"
           }
         ],
@@ -7844,6 +11359,96 @@
             "qty": 30,
             "rowDate": "10/10/2026",
             "unit": "لفة"
+          },
+          {
+            "description": "خرطوم 16مم 45متر (احمر)",
+            "discounts": 0,
+            "invoiceNo": "",
+            "price": 450,
+            "productCode": "2161",
+            "qty": 40,
+            "rowDate": "5/11/2026",
+            "unit": "لفة"
+          },
+          {
+            "description": "خرطوم 16مم 45متر (ازرق)",
+            "discounts": 0,
+            "invoiceNo": "",
+            "price": 450,
+            "productCode": "2162",
+            "qty": 40,
+            "rowDate": "5/11/2026",
+            "unit": "لفة"
+          },
+          {
+            "description": "خرطوم 23مم",
+            "discounts": 0,
+            "invoiceNo": "",
+            "price": 550,
+            "productCode": "223",
+            "qty": 30,
+            "rowDate": "5/11/2026",
+            "unit": "لفة"
+          },
+          {
+            "description": "خرطوم 20مم مقاوم ",
+            "discounts": 0,
+            "invoiceNo": "",
+            "price": 1100,
+            "productCode": "320",
+            "qty": 15,
+            "rowDate": "5/11/2026",
+            "unit": "لفة"
+          },
+          {
+            "description": "علبه 4 مخرج",
+            "discounts": 0,
+            "invoiceNo": "",
+            "price": 550,
+            "productCode": "4444",
+            "qty": 5,
+            "rowDate": "5/11/2026",
+            "unit": "شكارة"
+          },
+          {
+            "description": "مواسير 40مم 3م*10",
+            "discounts": 0,
+            "invoiceNo": "",
+            "price": 650,
+            "productCode": "540",
+            "qty": 10,
+            "rowDate": "5/11/2026",
+            "unit": "عدد"
+          },
+          {
+            "description": "خرطوم 16مم 45متر (احمر)",
+            "discounts": 0,
+            "invoiceNo": "",
+            "price": 450,
+            "productCode": "2161",
+            "qty": 40,
+            "rowDate": "2026/11/11",
+            "unit": "لفة"
+          },
+          {
+            "description": "خرطوم 16مم 45متر (ازرق)",
+            "discounts": 0,
+            "invoiceNo": "",
+            "price": 450,
+            "productCode": "2162",
+            "qty": 40,
+            "rowDate": "2026/11/11",
+            "unit": "لفة"
+          },
+          {
+            "description": "خرطوم 23مم",
+            "discounts": 0,
+            "invoiceNo": "",
+            "price": 550,
+            "productCode": "223",
+            "qty": 20,
+            "rowDate": "2026/11/11",
+            "unit": "لفة"
           }
         ],
         "supplier": "المتحده"
@@ -7903,6 +11508,56 @@
             "qty": 1,
             "rowDate": "14/10/2026",
             "unit": "عدد"
+          },
+          {
+            "description": "72ب*704ط",
+            "discounts": 0,
+            "invoiceNo": "",
+            "price": 2600,
+            "productCode": "",
+            "qty": 50.688,
+            "rowDate": "2026/10/21",
+            "unit": "عدد"
+          },
+          {
+            "description": "48ب*704ط",
+            "discounts": 0,
+            "invoiceNo": "",
+            "price": 2600,
+            "productCode": "",
+            "qty": 33.792,
+            "rowDate": "2026/10/28",
+            "unit": "عدد"
+          },
+          {
+            "description": "48ب*704ط",
+            "discounts": 0,
+            "invoiceNo": "",
+            "price": 2600,
+            "productCode": "",
+            "qty": 33.792,
+            "rowDate": "2026/11/11",
+            "unit": "عدد"
+          },
+          {
+            "description": "3ب*16896ط",
+            "discounts": 0,
+            "invoiceNo": "",
+            "price": 2600,
+            "productCode": "",
+            "qty": 50.688,
+            "rowDate": "2026/11/18",
+            "unit": "عدد"
+          },
+          {
+            "description": "3ب*16896",
+            "discounts": 0,
+            "invoiceNo": "",
+            "price": 2700,
+            "productCode": "",
+            "qty": 50.688,
+            "rowDate": "2026/11/25",
+            "unit": "عدد"
           }
         ],
         "supplier": "محمود زيتون"
@@ -7951,6 +11606,16 @@
             "productCode": "",
             "qty": 38,
             "rowDate": "14/10/2026",
+            "unit": "عدد"
+          },
+          {
+            "description": "توريد طوب طفلى",
+            "discounts": 0,
+            "invoiceNo": "",
+            "price": 5200,
+            "productCode": "",
+            "qty": 29,
+            "rowDate": "2026/11/25",
             "unit": "عدد"
           }
         ],
