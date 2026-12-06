@@ -3989,42 +3989,67 @@ function submitEditExpense(e) {
 
 function openEditRevenueModal(id) {
     const rev = revenue.find(x => String(x.id) === String(id));
-    if (!rev) return;
-    const setV = (elemId, val) => { const el = gi(elemId); if (el) el.value = (val !== undefined && val !== null) ? val : ''; };
-    setV('editRevenueId', rev.id);
-    setV('editRevenueDate', rev.date);
-    setV('editRevenueFlowType', rev.flowType);
-    setV('editRevenueTender', rev.tender);
-    setV('editRevenueExtractNo', rev.extractNo);
-    setV('editRevenueRef', rev.ref);
-    setV('editRevenueAmount', rev.amount);
-    openModal('editRevenueModal');
+    if (!rev) { showToast('⚠️ تعذر العثور على الإيراد', 'error'); return; }
+    let ov = document.getElementById('revEditOverlay');
+    if (ov) ov.remove();
+    const esc = v => String(v === undefined || v === null ? '' : v).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
+    const inp = 'width:100%;padding:10px 12px;border:1px solid #ccc;border-radius:8px;font-size:15px;font-family:inherit;box-sizing:border-box;';
+    const lbl = 'display:block;margin-bottom:5px;font-weight:600;color:#333;font-size:14px;';
+    ov = document.createElement('div');
+    ov.id = 'revEditOverlay';
+    ov.style.cssText = 'position:fixed;top:0;left:0;width:100vw;height:100vh;background:rgba(0,0,0,0.55);z-index:2147483000;display:flex;align-items:center;justify-content:center;direction:rtl;font-family:Cairo,Tajawal,sans-serif;';
+    ov.innerHTML = `
+      <div style="background:#fff;border-radius:14px;padding:24px 26px;width:460px;max-width:92vw;max-height:90vh;overflow:auto;box-shadow:0 15px 50px rgba(0,0,0,0.35);">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;">
+          <h3 style="margin:0;color:#222;">✏️ تعديل الإيراد</h3>
+          <button type="button" id="revEditClose" style="border:none;background:#eee;border-radius:8px;width:34px;height:34px;cursor:pointer;font-size:16px;">✕</button>
+        </div>
+        <div style="margin-bottom:12px;"><label style="${lbl}">التاريخ *</label><input id="revEdDate" type="text" placeholder="YYYY/MM/DD" style="${inp}" value="${esc((rev.date||'').replace(/-/g,'/'))}"></div>
+        <div style="margin-bottom:12px;"><label style="${lbl}">نوع التدفق *</label><input id="revEdFlow" type="text" style="${inp}" value="${esc(rev.flowType)}"></div>
+        <div style="margin-bottom:12px;"><label style="${lbl}">اسم المشروع / المناقصة</label><input id="revEdTender" type="text" style="${inp}" value="${esc(rev.tender)}"></div>
+        <div style="margin-bottom:12px;"><label style="${lbl}">رقم المستخلص</label><input id="revEdExtract" type="text" style="${inp}" value="${esc(rev.extractNo)}"></div>
+        <div style="margin-bottom:12px;"><label style="${lbl}">الرقم المرجعي / الإيصال</label><input id="revEdRef" type="text" style="${inp}" value="${esc(rev.ref)}"></div>
+        <div style="margin-bottom:18px;"><label style="${lbl}">المبلغ المستلم (ج.م) *</label><input id="revEdAmount" type="number" step="0.01" min="0" style="${inp}" value="${esc(rev.amount)}"></div>
+        <div style="display:flex;gap:10px;">
+          <button type="button" id="revEditSave" style="flex:1;padding:12px;border:none;border-radius:8px;background:#2e7d32;color:#fff;font-size:15px;font-weight:700;cursor:pointer;font-family:inherit;">💾 حفظ التعديلات</button>
+          <button type="button" id="revEditCancel" style="flex:1;padding:12px;border:1px solid #ccc;border-radius:8px;background:#fff;color:#333;font-size:15px;cursor:pointer;font-family:inherit;">إلغاء</button>
+        </div>
+      </div>`;
+    document.body.appendChild(ov);
+    const close = () => { const o = document.getElementById('revEditOverlay'); if (o) o.remove(); };
+    ov.addEventListener('click', e => { if (e.target === ov) close(); });
+    document.getElementById('revEditClose').onclick = close;
+    document.getElementById('revEditCancel').onclick = close;
+    document.getElementById('revEditSave').onclick = () => submitEditRevenue(null, rev.id);
+    if (typeof flatpickr !== 'undefined') {
+        try { flatpickr('#revEdDate', { dateFormat: 'Y/m/d', allowInput: true, disableMobile: true, defaultDate: (rev.date||'').replace(/-/g,'/') || null }); } catch(e) {}
+    }
+    setTimeout(() => { const a = document.getElementById('revEdAmount'); if (a) a.focus(); }, 50);
 }
 
-function submitEditRevenue(e) {
+function submitEditRevenue(e, id) {
     if (e && e.preventDefault) e.preventDefault();
-    const id = gv('editRevenueId');
     const rev = revenue.find(x => String(x.id) === String(id));
-    if (!rev) return;
-    const date = gv('editRevenueDate'), flowType = gv('editRevenueFlowType').trim();
-    const tender = gv('editRevenueTender').trim(), extractNo = gv('editRevenueExtractNo').trim();
-    const ref = gv('editRevenueRef').trim(), amount = parseFloat(gv('editRevenueAmount'));
+    if (!rev) { showToast('⚠️ تعذر العثور على الإيراد', 'error'); return; }
+    const val = i => { const el = document.getElementById(i); return el ? String(el.value).trim() : ''; };
+    const date = val('revEdDate'), flowType = val('revEdFlow');
+    const amount = parseFloat(val('revEdAmount'));
     if (!date || !flowType || !amount || amount <= 0) {
-        showToast('⚠️ أكمل البيانات المطلوبة للتعديل', 'error');
+        showToast('⚠️ أكمل البيانات المطلوبة (التاريخ، نوع التدفق، المبلغ)', 'error');
         return;
     }
     rev.date = date;
     rev.flowType = flowType;
-    rev.tender = tender;
-    rev.extractNo = extractNo;
-    rev.ref = ref;
+    rev.tender = val('revEdTender');
+    rev.extractNo = val('revEdExtract');
+    rev.ref = val('revEdRef');
     rev.amount = amount;
     rev.updatedAt = new Date().toISOString();
     save();
-    renderRevenue();
-    renderOverview();
-    renderFinancialSummary();
-    closeModal('editRevenueModal');
+    try { renderRevenue(); } catch(err) {}
+    try { renderOverview(); } catch(err) {}
+    try { renderFinancialSummary(); } catch(err) {}
+    const o = document.getElementById('revEditOverlay'); if (o) o.remove();
     showToast('✅ تم تعديل الإيراد بنجاح', 'success');
 }
 
