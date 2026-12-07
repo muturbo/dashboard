@@ -1079,6 +1079,7 @@ let expenses = (typeof EMBEDDED_BACKUP_DATA !== 'undefined' && EMBEDDED_BACKUP_D
 let revenue = (typeof EMBEDDED_BACKUP_DATA !== 'undefined' && EMBEDDED_BACKUP_DATA.revenue) ? JSON.parse(JSON.stringify(EMBEDDED_BACKUP_DATA.revenue)) : [];
 
 function ensureNonEmptyState() {
+    if (window._serverLoaded) return; /* real data loaded: never refill from old embedded copy */
     if (typeof EMBEDDED_BACKUP_DATA === 'undefined' || !EMBEDDED_BACKUP_DATA) return;
     if (!contractors || !Array.isArray(contractors) || contractors.length === 0) contractors = JSON.parse(JSON.stringify(EMBEDDED_BACKUP_DATA.contractors || []));
     if (!payments || !Array.isArray(payments) || payments.length === 0) payments = JSON.parse(JSON.stringify(EMBEDDED_BACKUP_DATA.payments || []));
@@ -1316,6 +1317,7 @@ const SK = {
 function sanitizeRows(){
     ensureNonEmptyState();
     if(extracts && Array.isArray(extracts)) extracts.forEach(ex=>{if(!Array.isArray(ex.rows))ex.rows=[];});
+    if(supplierExtracts && Array.isArray(supplierExtracts)) supplierExtracts.forEach(ex=>{if(!Array.isArray(ex.rows))ex.rows=[];});
     const fixD = (s) => s ? String(s).replace(/-/g, '/') : s;
     if(payments && Array.isArray(payments)) payments.forEach(p => { if(p.date) p.date = fixD(p.date); });
     if(expenses && Array.isArray(expenses)) expenses.forEach((e, idx) => { if(e.date) e.date = fixD(e.date); if(!e.id) e.id = 'exp_' + (Date.now() + idx); });
@@ -1323,20 +1325,18 @@ function sanitizeRows(){
     if(extracts && Array.isArray(extracts)) extracts.forEach(ex => {
         if(ex.date) ex.date = fixD(ex.date);
         if(ex.rows) {
-            ex.rows.forEach(r => { if(r.rowDate) r.rowDate = fixD(r.rowDate); if(r.date) r.date = fixD(r.date); });
-            ex.rows.sort((a,b) => parseDateValue(a.rowDate || a.date) - parseDateValue(b.rowDate || b.date));
+            (ex.rows||[]).forEach(r => { if(r.rowDate) r.rowDate = fixD(r.rowDate); if(r.date) r.date = fixD(r.date); });
         }
     });
     if(supplierExtracts && Array.isArray(supplierExtracts)) supplierExtracts.forEach(ex => {
         if(ex.date) ex.date = fixD(ex.date);
         if(ex.rows) {
-            ex.rows.forEach(r => { if(r.rowDate) r.rowDate = fixD(r.rowDate); if(r.date) r.date = fixD(r.date); });
-            ex.rows.sort((a,b) => parseDateValue(a.rowDate || a.date) - parseDateValue(b.rowDate || b.date));
+            (ex.rows||[]).forEach(r => { if(r.rowDate) r.rowDate = fixD(r.rowDate); if(r.date) r.date = fixD(r.date); });
         }
     });
     if(supplierExtracts && Array.isArray(supplierExtracts)) supplierExtracts.forEach(ex => {
         if(ex.date) ex.date = fixD(ex.date);
-        if(ex.rows) ex.rows.forEach(r => { if(r.rowDate) r.rowDate = fixD(r.rowDate); if(r.date) r.date = fixD(r.date); });
+        if(ex.rows) (ex.rows||[]).forEach(r => { if(r.rowDate) r.rowDate = fixD(r.rowDate); if(r.date) r.date = fixD(r.date); });
     });
     if(inventory && Array.isArray(inventory)) inventory.forEach(p => {
         if(p.transactions) p.transactions.forEach(t => { if(t.date) t.date = fixD(t.date); });
@@ -1410,32 +1410,44 @@ function saveLocal(key,data){ try{localStorage.setItem(key,JSON.stringify(data))
 
 // Save to localStorage (cache)
 function saveToCache(){
-    if ((!contractors || contractors.length === 0) && typeof EMBEDDED_BACKUP_DATA !== 'undefined' && EMBEDDED_BACKUP_DATA.contractors) {
-        contractors = JSON.parse(JSON.stringify(EMBEDDED_BACKUP_DATA.contractors));
-    }
-    if ((!payments || payments.length === 0) && typeof EMBEDDED_BACKUP_DATA !== 'undefined' && EMBEDDED_BACKUP_DATA.payments) {
-        payments = JSON.parse(JSON.stringify(EMBEDDED_BACKUP_DATA.payments));
-    }
-    saveLocal(SK.items,items);
-    saveLocal(SK.contractors,contractors);
-    saveLocal(SK.payments,payments);
-    saveLocal(SK.extracts,extracts);
-    saveLocal(SK.supplierExtracts,supplierExtracts);
-    saveLocal(SK.inventory,inventory);
-    saveLocal(SK.supplyItemsList,supplyItemsList);
-    saveLocal(SK.expenses,expenses);
-    saveLocal(SK.revenue,revenue);
+    try {
+        if (!window._serverLoaded && (!contractors || contractors.length === 0) && typeof EMBEDDED_BACKUP_DATA !== 'undefined' && EMBEDDED_BACKUP_DATA.contractors) {
+            contractors = JSON.parse(JSON.stringify(EMBEDDED_BACKUP_DATA.contractors));
+        }
+        if (!window._serverLoaded && (!payments || payments.length === 0) && typeof EMBEDDED_BACKUP_DATA !== 'undefined' && EMBEDDED_BACKUP_DATA.payments) {
+            payments = JSON.parse(JSON.stringify(EMBEDDED_BACKUP_DATA.payments));
+        }
+        saveLocal(SK.items,items);
+        saveLocal(SK.contractors,contractors);
+        saveLocal(SK.payments,payments);
+        saveLocal(SK.extracts,extracts);
+        saveLocal(SK.supplierExtracts,supplierExtracts);
+        saveLocal(SK.inventory,inventory);
+        saveLocal(SK.supplyItemsList,supplyItemsList);
+        saveLocal(SK.expenses,expenses);
+        saveLocal(SK.revenue,revenue);
 
-    if (typeof contractors !== 'undefined' && contractors && contractors.length > 0) {
-        let ts = new Date().toISOString();
-        let backupData = {items,contractors,payments,extracts,supplierExtracts,inventory,supplyItemsList,expenses,revenue};
-        let backups = [];
-        try { backups = JSON.parse(localStorage.getItem('sc_backup_daily') || '[]'); if(!Array.isArray(backups)) backups=[]; } catch(e){ backups=[]; }
-        backups.push({ts: ts, data: backupData});
-        if (backups.length > 3) backups.shift();
-        localStorage.setItem('sc_backup_daily', JSON.stringify(backups));
-        localStorage.setItem('sc_auto_backup_timestamp', ts);
-        localStorage.setItem('sc_auto_backup_data', JSON.stringify(backupData));
+        /* Local safety snapshots: at most once every 10 minutes (was on every keystroke = ~1MB write each time) */
+        const now = Date.now();
+        if (contractors && contractors.length > 0 && (!window._lastSnapshotAt || now - window._lastSnapshotAt > 600000)) {
+            window._lastSnapshotAt = now;
+            try {
+                const ts = new Date().toISOString();
+                const backupData = {items,contractors,payments,extracts,supplierExtracts,inventory,supplyItemsList,expenses,revenue};
+                let backups = [];
+                try { backups = JSON.parse(localStorage.getItem('sc_backup_daily') || '[]'); if(!Array.isArray(backups)) backups=[]; } catch(e){ backups=[]; }
+                backups.push({ts: ts, data: backupData});
+                while (backups.length > 3) backups.shift();
+                localStorage.setItem('sc_backup_daily', JSON.stringify(backups));
+                localStorage.setItem('sc_auto_backup_timestamp', ts);
+                localStorage.removeItem('sc_auto_backup_data');
+            } catch(snapErr) {
+                try { localStorage.removeItem('sc_backup_daily'); } catch(e) {}
+                console.warn('Local snapshot skipped (storage full):', snapErr && snapErr.message);
+            }
+        }
+    } catch(err) {
+        console.warn('saveToCache failed:', err && err.message);
     }
 }
 
@@ -1613,6 +1625,7 @@ async function loadFromServer(){
 
         if (data && typeof data === 'object') {
             isServerMode = true;
+            window._serverLoaded = true;
             lastSyncHash = JSON.stringify(data);
 
             if (Array.isArray(data.items) && data.items.length > 0) items = data.items;
@@ -1660,6 +1673,7 @@ async function autoSync(){
         const hash=JSON.stringify(data);
         if(hash!==lastSyncHash){
             lastSyncHash=hash;
+            window._serverLoaded = true;
             items=data.items||items;
             contractors=data.contractors||contractors;
             payments=data.payments||payments;
@@ -1705,7 +1719,7 @@ function showSyncStatus(status){
 
 // Save everywhere
 async function save(){
-    saveToCache();
+    try { saveToCache(); } catch(e) {}
     if(typeof renderBalances==='function') try{renderBalances();}catch(e){}
     saveToServer();
 }
@@ -2542,7 +2556,6 @@ function saveStatementPDF(){
 }
 
 function renderOverview(){
-    showSyncStatus('synced');
     const ctrOnly=contractors.filter(c=>!isSupplyItem(c.item));
     const supOnly=contractors.filter(c=>isSupplyItem(c.item));
     animCount('statContractors',ctrOnly.length);
@@ -3161,7 +3174,7 @@ function renderBalance(item,ctr){
     show('balanceCard');
     const cExtracts=extracts.filter(ex=>ex.contractor===ctr&&ex.item===item);
     const totalDue=cExtracts.reduce((s,ex)=>{
-        return s+ex.rows.reduce((rs,r)=>{
+        return s+(ex.rows||[]).reduce((rs,r)=>{
             const totalQty=(r.prevQty||0)+(r.currentQty||0);
             const gross=totalQty*(r.price||0)*((r.itemPct||100)/100)*((r.disbursementPct||100)/100);
             return rs+gross-(r.deductions||0);
@@ -3184,7 +3197,7 @@ function renderExtract(){
     gi('extractNotes').value=ex.notes||'';
 
     const sortOrder = (gi('extractSortOrder') ? gv('extractSortOrder') : 'asc') || 'asc';
-    let rowsToDisplay = [...ex.rows];
+    let rowsToDisplay = [...(ex.rows||[])];
     if(sortOrder === 'asc') {
         rowsToDisplay.sort((a, b) => parseDateValue(a.rowDate || a.date) - parseDateValue(b.rowDate || b.date));
     } else if(sortOrder === 'desc') {
@@ -3219,7 +3232,7 @@ function renderExtract(){
 }
 function calcExtractTotals(ex){
     let grandTotal=0;
-    ex.rows.forEach(r=>{
+    (ex.rows||[]).forEach(r=>{
         const totalQty=(r.prevQty||0)+(r.currentQty||0);
         const gross=totalQty*(r.price||0)*((r.itemPct||100)/100)*((r.disbursementPct||100)/100);
         grandTotal+=gross-(r.deductions||0);
@@ -3345,7 +3358,7 @@ function printExtract(){
     }
     if(!ex) return;
     let grandTotal=0;
-    ex.rows.forEach(r=>{
+    (ex.rows||[]).forEach(r=>{
         const tq=(r.prevQty||0)+(r.currentQty||0);
         grandTotal+=tq*(r.price||0)*((r.itemPct||100)/100)*((r.disbursementPct||100)/100)-(r.deductions||0);
     });
@@ -3364,7 +3377,7 @@ function printExtract(){
         </table>
         <table style="width:100%;border-collapse:collapse;margin-bottom:20px;">
             <thead><tr style="background:#e0e0e0;">${headers.map(h=>`<th style="${th}">${h}</th>`).join('')}</tr></thead>
-            <tbody>${ex.rows.map((r,i)=>{
+            <tbody>${(currentExtractId==='combined' ? ex.rows : _rowsInDisplayOrder(ex.rows,'extractSortOrder')).map((r,i)=>{
                 const tq=(r.prevQty||0)+(r.currentQty||0);
                 const rowTotal=tq*(r.price||0)*((r.itemPct||100)/100)*((r.disbursementPct||100)/100)-(r.deductions||0);
                 return `<tr>${[toAr(i+1),fmtDate(r.rowDate),r.buildingNo||'—',r.description||'—',r.unit,r.type,fmtNum(r.price),toAr(r.itemPct)+'%',fmtNum(r.prevQty||0),fmtNum(r.currentQty||0),fmtNum(tq),toAr(r.disbursementPct)+'%',fmtNum(r.deductions||0),fmtNum(rowTotal)].map(c=>`<td style="${td}">${c}</td>`).join('')}</tr>`;
@@ -3411,7 +3424,7 @@ function buildExtractHTML(){
     const ex = extracts.find(x => String(x.id) === String(currentExtractId));
     if (!ex) return null;
     let grandTotal = 0;
-    ex.rows.forEach(r => {
+    (ex.rows||[]).forEach(r => {
         const tq = (r.prevQty||0) + (r.currentQty||0);
         grandTotal += tq * (r.price||0) * ((r.itemPct||100)/100) * ((r.disbursementPct||100)/100) - (r.deductions||0);
     });
@@ -3433,7 +3446,7 @@ function buildExtractHTML(){
     html += '</table>';
     html += '<table style="width:100%;border-collapse:collapse;margin-bottom:15px;">';
     html += '<thead><tr style="background:#e0e0e0;">' + headers.map(h=>'<th style="' + th + '">' + h + '</th>').join('') + '</tr></thead>';
-    html += '<tbody>' + ex.rows.map((r,i)=>{
+    html += '<tbody>' + (ex.rows||[]).map((r,i)=>{
         const tq = (r.prevQty||0) + (r.currentQty||0);
         const rowTotal = tq * (r.price||0) * ((r.itemPct||100)/100) * ((r.disbursementPct||100)/100) - (r.deductions||0);
         return '<tr>' + [toAr(i+1),fmtDate(r.rowDate),r.buildingNo||'—',r.description||'—',r.unit,r.type,fmtNum(r.price),toAr(r.itemPct)+'%',fmtNum(r.prevQty||0),fmtNum(r.currentQty||0),fmtNum(tq),toAr(r.disbursementPct)+'%',fmtNum(r.deductions||0),fmtNum(rowTotal)].map(c=>'<td style="' + td + '">' + c + '</td>').join('') + '</tr>';
@@ -3586,7 +3599,7 @@ function onSupExtractSupplierChange(){
 function renderSupBalance(item,sup){
     let executed=0;
     supplierExtracts.filter(ex=>ex.supplier===sup&&ex.item===item).forEach(ex=>{
-        ex.rows.forEach(r=>{executed+=(r.qty||0)*(r.price||0)-(r.discounts||0);});
+        (ex.rows||[]).forEach(r=>{executed+=(r.qty||0)*(r.price||0)-(r.discounts||0);});
     });
     const paid=payments.filter(p=>p.contractor===sup&&p.item===item).reduce((s,p)=>s+p.amount,0);
     gi('supBalExecuted').textContent=fmtCur(executed);
@@ -3659,7 +3672,7 @@ function renderSupExtract(){
     }
 
     const sortOrder = (gi('supExtractSortOrder') ? gv('supExtractSortOrder') : 'asc') || 'asc';
-    let rowsToDisplay = [...ex.rows];
+    let rowsToDisplay = [...(ex.rows||[])];
     if(sortOrder === 'asc') {
         rowsToDisplay.sort((a, b) => parseDateValue(a.rowDate || a.date) - parseDateValue(b.rowDate || b.date));
     } else if(sortOrder === 'desc') {
@@ -3706,9 +3719,9 @@ function calcSupExtractTotals(ex){
     if(!ex || !ex.rows) return;
     let grandTotal=0;
     if (isReadyMixItem(ex.item)) {
-        ex.rows.forEach(r=>{grandTotal+=(r.qty||0)*(r.price||0);});
+        (ex.rows||[]).forEach(r=>{grandTotal+=(r.qty||0)*(r.price||0);});
     } else {
-        ex.rows.forEach(r=>{grandTotal+=(r.qty||0)*(r.price||0)-(r.discounts||0);});
+        (ex.rows||[]).forEach(r=>{grandTotal+=(r.qty||0)*(r.price||0)-(r.discounts||0);});
     }
     const totalEl = gi('supExtractGrandTotal');
     if(totalEl) totalEl.textContent=fmtNum(grandTotal);
@@ -3771,6 +3784,45 @@ function updateSupExtractRow(idx, field, val, inputEl){
         saveToServer();
     },1200);
 }
+
+
+/* ===== Added by audit: row reordering + combined-row delete (were called but never defined) ===== */
+function moveExtractRow(idx, dir){
+    const ex = extracts.find(x => String(x.id) === String(currentExtractId)); if(!ex || !ex.rows) return;
+    const j = idx + dir; if(j < 0 || j >= ex.rows.length) return;
+    const t = ex.rows[idx]; ex.rows[idx] = ex.rows[j]; ex.rows[j] = t;
+    const so = gi('extractSortOrder'); if(so && so.value !== 'none') so.value = 'none';
+    renderExtract(); save();
+}
+function moveSupExtractRow(idx, dir){
+    const ex = supplierExtracts.find(x => String(x.id) === String(currentSupExtractId)); if(!ex || !ex.rows) return;
+    const j = idx + dir; if(j < 0 || j >= ex.rows.length) return;
+    const t = ex.rows[idx]; ex.rows[idx] = ex.rows[j]; ex.rows[j] = t;
+    const so = gi('supExtractSortOrder'); if(so && so.value !== 'none') so.value = 'none';
+    renderSupExtract(); save();
+}
+function deleteRowFromCombined(extractNumber, rowDate, desc, qty){
+    const item = gv('supExtractItemSelect'), sup = gv('supExtractSupplierSelect');
+    const ex = supplierExtracts.find(x => x.supplier === sup && x.item === item && String(x.number) === String(extractNumber));
+    if(!ex || !Array.isArray(ex.rows)){ showToast('⚠️ تعذر العثور على المستخلص الأصلي', 'error'); return; }
+    const norm = s => String(s || '').replace(/-/g, '/').trim();
+    const i = ex.rows.findIndex(r => norm(r.rowDate || r.date) === norm(rowDate) && String(r.description || r.element || '').trim() === String(desc || '').trim() && (parseFloat(r.qty) || 0) === (parseFloat(qty) || 0));
+    if(i < 0){ showToast('⚠️ تعذر العثور على البند داخل المستخلص رقم ' + extractNumber, 'error'); return; }
+    if(!confirm('هل تريد حذف هذا البند من المستخلص رقم ' + extractNumber + '؟')) return;
+    ex.rows.splice(i, 1);
+    save();
+    renderCombinedSupExtract();
+    if(typeof renderSupBalance === 'function') try { renderSupBalance(ex.item, ex.supplier); } catch(e) {}
+    showToast('🗑️ تم حذف البند من المستخلص رقم ' + extractNumber, 'info');
+}
+function _rowsInDisplayOrder(rows, sortSelId){
+    const so = (gi(sortSelId) ? gv(sortSelId) : 'asc') || 'asc';
+    const out = [...(rows || [])];
+    if(so === 'asc') out.sort((a,b) => parseDateValue(a.rowDate || a.date) - parseDateValue(b.rowDate || b.date));
+    else if(so === 'desc') out.sort((a,b) => parseDateValue(b.rowDate || b.date) - parseDateValue(a.rowDate || a.date));
+    return out;
+}
+window.moveExtractRow = moveExtractRow; window.moveSupExtractRow = moveSupExtractRow; window.deleteRowFromCombined = deleteRowFromCombined;
 
 function removeSupExtractRow(idx){
     const ex = supplierExtracts.find(x => String(x.id) === String(currentSupExtractId));
@@ -3847,7 +3899,7 @@ function printSupExtract(){
 
     const isReadyMix = isReadyMixItem(ex.item);
     let grandTotal=0;
-    ex.rows.forEach(r=>{
+    (ex.rows||[]).forEach(r=>{
         grandTotal += isReadyMix ? (r.qty||0)*(r.price||0) : (r.qty||0)*(r.price||0)-(r.discounts||0);
     });
     const totalPaid=payments.filter(p=>p.contractor===ex.supplier&&p.item===ex.item).reduce((s,p)=>s+p.amount,0);
@@ -3870,7 +3922,7 @@ function printSupExtract(){
         </table>
         <table style="width:100%;border-collapse:collapse;margin-bottom:20px;">
             <thead><tr style="background:#e0e0e0;">${headers.map(h=>`<th style="${th}">${h}</th>`).join('')}</tr></thead>
-            <tbody>${ex.rows.map((r,i)=>{
+            <tbody>${(currentSupExtractId==='combined' ? ex.rows : _rowsInDisplayOrder(ex.rows,'supExtractSortOrder')).map((r,i)=>{
                 if (isReadyMix) {
                     const rowTotal=(r.qty||0)*(r.price||0);
                     return `<tr>${[i+1, fmtDate(r.rowDate), r.element||r.description||'—', toAr(r.content||'—'), toAr(r.strength||'—'), fmtNum(r.qty||0), fmtNum(r.supplierQty||0), fmtNum(r.price||0), fmtNum(rowTotal)].map(c=>`<td style="${td}">${c}</td>`).join('')}</tr>`;
@@ -4289,7 +4341,7 @@ function calcBalances(){
     extracts.forEach(ex=>{
         const key=ex.contractor+'||'+ex.item;
         if(!seen[key]) seen[key]={name:ex.contractor,item:ex.item,type:'contractor',extractTotal:0,paidTotal:0};
-        ex.rows.forEach(r=>{
+        (ex.rows||[]).forEach(r=>{
             const qty=(parseFloat(r.currentQty)||0)+(parseFloat(r.prevQty)||0);
             const itemPct = (r.itemPct !== undefined && r.itemPct !== null) ? (parseFloat(r.itemPct)/100) : 1;
             const disbPct = (r.disbursementPct !== undefined && r.disbursementPct !== null) ? (parseFloat(r.disbursementPct)/100) : 1;
@@ -4301,7 +4353,7 @@ function calcBalances(){
     supplierExtracts.forEach(ex=>{
         const key=ex.supplier+'||'+ex.item;
         if(!seen[key]) seen[key]={name:ex.supplier,item:ex.item,type:'supplier',extractTotal:0,paidTotal:0};
-        ex.rows.forEach(r=>{
+        (ex.rows||[]).forEach(r=>{
             seen[key].extractTotal += (parseFloat(r.qty)||0)*(parseFloat(r.price)||0)-(parseFloat(r.discounts)||0);
         });
     });
@@ -5686,7 +5738,7 @@ function exportRevenueToExcel() {
 }
 
 function exportStatementToExcel() {
-    const item = gv('stmtItemSelect'), contractor = gv('stmtContractorSelect');
+    const item = gv('statementItem'), contractor = gv('statementContractor');
     if(!item || !contractor) { showToast('اختر المقاول أولاً', 'error'); return; }
 
     const pList = payments.filter(p => p.contractor === contractor && p.item === item);
@@ -5726,7 +5778,7 @@ function exportExtractToExcel() {
         ['مسلسل', 'التاريخ', 'رقم العمارة', 'بيان الأعمال', 'الوحدة', 'النوع', 'السعر', 'نسبة البند %', 'كمية سابقة', 'كمية حالية', 'إجمالي الكمية', 'نسبة الصرف %', 'الاستقطاعات', 'إجمالي المستحق (ج.م)']
     ];
 
-    ex.rows.forEach((r, i) => {
+    (ex.rows||[]).forEach((r, i) => {
         const rowNum = i + 3; // Excel row index (1-based, 2 header rows)
         data.push([
             i + 1,
@@ -5778,7 +5830,7 @@ function exportSupExtractToExcel() {
             ['مستخلص خرسانة جاهزة رقم:', ex.number, 'المورد:', ex.supplier, 'البند:', ex.item, 'التاريخ:', (ex.date || '').replace(/-/g, '/')],
             ['مسلسل', 'تاريخ الصب', 'العنصر', 'المحتوى', 'الجهد', 'كمية الشركة', 'كمية المورد', 'السعر', 'القيمة (ج.م)']
         ];
-        ex.rows.forEach((r, i) => {
+        (ex.rows||[]).forEach((r, i) => {
             const rowNum = i + 3;
             data.push([
                 i + 1,
@@ -5801,7 +5853,7 @@ function exportSupExtractToExcel() {
             ['مستخلص مورد رقم:', ex.number, 'المورد:', ex.supplier, 'البند:', ex.item, 'التاريخ:', (ex.date || '').replace(/-/g, '/')],
             ['مسلسل', 'التاريخ', 'كود الصنف', 'البيان', 'الوحدة', 'رقم الفاتورة', 'الكمية', 'السعر', 'خصومات', 'إجمالي المستحق (ج.م)']
         ];
-        ex.rows.forEach((r, i) => {
+        (ex.rows||[]).forEach((r, i) => {
             const rowNum = i + 3;
             data.push([
                 i + 1,
@@ -5895,10 +5947,7 @@ function submitAddPayment(e){
 }
 if (typeof submitAddPayment !== 'undefined') window.submitAddPayment = submitAddPayment;
 
-function saveStatementPDF(){
-    if(typeof printStatement === 'function') printStatement();
-    else showToast('يرجى استخدام زر الطباعة','info');
-}
+/* removed duplicate saveStatementPDF (called non-existent printStatement) */
 if (typeof saveStatementPDF !== 'undefined') window.saveStatementPDF = saveStatementPDF;
 </script>
     <input type="file" id="importContractorsFile" accept=".xlsx, .xls" style="display:none;" onchange="importExcel(this, 'contractors')">
@@ -6034,28 +6083,18 @@ function verifyAndSelfHealDashboard() {
         if (healed) {
             console.log('[SHIELD] Dashboard structure self-healed.');
         } else {
-            console.log('[SHIELD] Dashboard structure verified & healthy.');
+            /* healthy */
         }
     } catch(e) {
         console.error('Self-healing error:', e);
     }
 }
 
-document.addEventListener('DOMContentLoaded', () => {
-    verifyAndSelfHealDashboard();
-    setInterval(verifyAndSelfHealDashboard, 60000);
-});
-
-
-
+/* Run the structure check once at startup only (it used to run twice every minute) */
 if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', () => {
-        verifyAndSelfHealDashboard();
-        setInterval(verifyAndSelfHealDashboard, 60000);
-    });
+    document.addEventListener('DOMContentLoaded', () => { verifyAndSelfHealDashboard(); });
 } else {
     verifyAndSelfHealDashboard();
-    setInterval(verifyAndSelfHealDashboard, 60000);
 }
 
 
